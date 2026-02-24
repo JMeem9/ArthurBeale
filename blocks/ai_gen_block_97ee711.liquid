@@ -1,0 +1,433 @@
+{% doc %}
+  @prompt
+    an announcement banner with scrolling text, enable toggle scroll on and off, add a clickable button next to text, display button directly next to text. Include a secondary text on a second line, put button on top line. allow adjustment of spacing between text and button and between line spacing, ADD A GRADIENT BACKGROUND, AMMEND BUTTON PADDING, ADD OPTION TO DISPLAY BUTTON BELOW MAIN TEXT ON MOBILE VIEW
+
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-announcement-banner-{{ ai_gen_id }} {
+    {% if block.settings.use_gradient %}
+      background: linear-gradient({{ block.settings.gradient_direction }}deg, {{ block.settings.gradient_color_1 }}, {{ block.settings.gradient_color_2 }});
+    {% else %}
+      background-color: {{ block.settings.background_color }};
+    {% endif %}
+    color: {{ block.settings.text_color }};
+    padding: {{ block.settings.padding }}px 20px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .ai-announcement-banner-content-{{ ai_gen_id }} {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: {{ block.settings.line_spacing }}px;
+    {% if block.settings.enable_scroll %}
+      animation: ai-announcement-scroll-{{ ai_gen_id }} {{ block.settings.scroll_speed }}s linear infinite;
+    {% endif %}
+  }
+
+  .ai-announcement-banner-main-row-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    gap: {{ block.settings.text_button_spacing }}px;
+    white-space: nowrap;
+  }
+
+  .ai-announcement-banner-text-{{ ai_gen_id }} {
+    font-size: {{ block.settings.text_size }}px;
+    font-weight: {{ block.settings.text_weight }};
+    margin: 0;
+  }
+
+  .ai-announcement-banner-secondary-text-{{ ai_gen_id }} {
+    font-size: {{ block.settings.secondary_text_size }}px;
+    margin: 0;
+    opacity: 0.8;
+  }
+
+  .ai-announcement-banner-button-{{ ai_gen_id }} {
+    background-color: {{ block.settings.button_background_color }};
+    color: {{ block.settings.button_text_color }};
+    border: 2px solid {{ block.settings.button_border_color }};
+    border-radius: {{ block.settings.button_border_radius }}px;
+    padding: {{ block.settings.button_padding_vertical }}px {{ block.settings.button_padding_horizontal }}px;
+    font-size: {{ block.settings.button_text_size }}px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+  }
+
+  .ai-announcement-banner-button-{{ ai_gen_id }}:hover {
+    background-color: {{ block.settings.button_hover_background_color }};
+    color: {{ block.settings.button_hover_text_color }};
+    border-color: {{ block.settings.button_hover_border_color }};
+  }
+
+  {% if block.settings.enable_scroll %}
+    @keyframes ai-announcement-scroll-{{ ai_gen_id }} {
+      0% {
+        transform: translateX(100%);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+    .ai-announcement-banner-{{ ai_gen_id }}:hover .ai-announcement-banner-content-{{ ai_gen_id }} {
+      animation-play-state: paused;
+    }
+  {% endif %}
+
+  @media screen and (max-width: 749px) {
+    {% if block.settings.button_mobile_layout == 'below' %}
+      .ai-announcement-banner-main-row-{{ ai_gen_id }} {
+        flex-direction: column;
+        gap: {{ block.settings.line_spacing | times: 0.8 }}px;
+        white-space: normal;
+      }
+
+      .ai-announcement-banner-text-{{ ai_gen_id }} {
+        text-align: center;
+      }
+    {% else %}
+      .ai-announcement-banner-main-row-{{ ai_gen_id }} {
+        gap: {{ block.settings.text_button_spacing | times: 0.8 }}px;
+      }
+    {% endif %}
+
+    .ai-announcement-banner-content-{{ ai_gen_id }} {
+      gap: {{ block.settings.line_spacing | times: 0.8 }}px;
+    }
+
+    .ai-announcement-banner-text-{{ ai_gen_id }} {
+      font-size: {{ block.settings.text_size | times: 0.9 }}px;
+    }
+
+    .ai-announcement-banner-secondary-text-{{ ai_gen_id }} {
+      font-size: {{ block.settings.secondary_text_size | times: 0.9 }}px;
+    }
+
+    .ai-announcement-banner-button-{{ ai_gen_id }} {
+      font-size: {{ block.settings.button_text_size | times: 0.9 }}px;
+      padding: {{ block.settings.button_padding_vertical | times: 0.8 }}px {{ block.settings.button_padding_horizontal | times: 0.8 }}px;
+    }
+  }
+{% endstyle %}
+
+<div class="ai-announcement-banner-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-announcement-banner-content-{{ ai_gen_id }}">
+    <div class="ai-announcement-banner-main-row-{{ ai_gen_id }}">
+      {% if block.settings.main_text != blank %}
+        <span class="ai-announcement-banner-text-{{ ai_gen_id }}">
+          {{ block.settings.main_text }}
+        </span>
+      {% endif %}
+      
+      {% if block.settings.button_text != blank and block.settings.button_link != blank %}
+        <a 
+          href="{{ block.settings.button_link }}" 
+          class="ai-announcement-banner-button-{{ ai_gen_id }}"
+        >
+          {{ block.settings.button_text }}
+        </a>
+      {% endif %}
+    </div>
+    
+    {% if block.settings.secondary_text != blank %}
+      <div class="ai-announcement-banner-secondary-text-{{ ai_gen_id }}">
+        {{ block.settings.secondary_text }}
+      </div>
+    {% endif %}</div>
+</div>
+
+{% schema %}
+{
+  "name": "Announcement banner",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "main_text",
+      "label": "Main text",
+      "default": "Free shipping on orders over $50"
+    },
+    {
+      "type": "text",
+      "id": "secondary_text",
+      "label": "Secondary text",
+      "default": "Limited time offer - shop now"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "Shop now"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Animation"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_scroll",
+      "label": "Enable scrolling text",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "scroll_speed",
+      "min": 5,
+      "max": 30,
+      "step": 1,
+      "unit": "s",
+      "label": "Scroll speed",
+      "default": 15
+    },
+    {
+      "type": "header",
+      "content": "Background"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_gradient",
+      "label": "Use gradient background",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "color",
+      "id": "gradient_color_1",
+      "label": "Gradient start color",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "color",
+      "id": "gradient_color_2",
+      "label": "Gradient end color",
+      "default": "#79bad3"
+    },
+    {
+      "type": "range",
+      "id": "gradient_direction",
+      "min": 0,
+      "max": 360,
+      "step": 15,
+      "unit": "deg",
+      "label": "Gradient direction",
+      "default": 90
+    },
+    {
+      "type": "header",
+      "content": "Text colors"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Button colors"
+    },
+    {
+      "type": "color",
+      "id": "button_background_color",
+      "label": "Button background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "color",
+      "id": "button_border_color",
+      "label": "Button border",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_background_color",
+      "label": "Button hover background",
+      "default": "#ff694d"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_text_color",
+      "label": "Button hover text",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_border_color",
+      "label": "Button hover border",
+      "default": "#ff694d"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "text_size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Main text size",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "secondary_text_size",
+      "min": 10,
+      "max": 18,
+      "step": 1,
+      "unit": "px",
+      "label": "Secondary text size",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "button_text_size",
+      "min": 10,
+      "max": 18,
+      "step": 1,
+      "unit": "px",
+      "label": "Button text size",
+      "default": 14
+    },
+    {
+      "type": "select",
+      "id": "text_weight",
+      "label": "Text weight",
+      "options": [
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "500"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "padding",
+      "min": 8,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Vertical padding",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "text_button_spacing",
+      "min": 8,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Text and button spacing",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "line_spacing",
+      "min": 4,
+      "max": 24,
+      "step": 2,
+      "unit": "px",
+      "label": "Line spacing",
+      "default": 8
+    },
+    {
+      "type": "select",
+      "id": "button_mobile_layout",
+      "label": "Button position on mobile",
+      "options": [
+        {
+          "value": "inline",
+          "label": "Next to text"
+        },
+        {
+          "value": "below",
+          "label": "Below text"
+        }
+      ],
+      "default": "inline"
+    },
+    {
+      "type": "range",
+      "id": "button_padding_vertical",
+      "min": 4,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Button vertical padding",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "button_padding_horizontal",
+      "min": 8,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Button horizontal padding",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "button_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Button border radius",
+      "default": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "Announcement banner"
+    }
+  ],
+  "tag": null
+}
+{% endschema %}

@@ -1,0 +1,332 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h3"
+          }
+        },
+        "reviews_io_reviewsio_rating_output_nidHMU": {
+          "type": "shopify://apps/reviews-io/blocks/reviewsio-rating-output/92a082e5-b297-4e88-b428-ac96cbc505f9",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "offers_mxJmph": {
+          "type": "offers",
+          "settings": {
+            "stack_offers": false,
+            "offer_1_title": "{{ product.metafields.custom.discount_code | metafield_text }}",
+            "offer_1_content": "",
+            "offer_2_title": "",
+            "offer_2_content": "",
+            "offer_3_title": "",
+            "offer_3_content": "",
+            "background": "#efefef",
+            "text_color": "",
+            "border_color": "#ff694d"
+          }
+        },
+        "inventory_nWDjdw": {
+          "type": "inventory",
+          "settings": {
+            "show_in_stock_quantity": false,
+            "low_inventory_threshold": 4,
+            "show_progress_bar": true,
+            "progress_bar_max_value": 50
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "selector_style": "block",
+            "swatch_selector_style": "block_swatch",
+            "variant_image_options": "",
+            "size_chart_page": "{{ product.metafields.custom.size_guide.value }}"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_TQECc3": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": true,
+            "atc_button_background": "#ff694d",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "text_nAthy4": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.custom.features | metafield_tag }}"
+          }
+        },
+        "complementary_products": {
+          "type": "complementary_products",
+          "settings": {
+            "title": "Pairs well with",
+            "products_count": 2,
+            "show_below_gallery": true,
+            "stack_products": false,
+            "show_quick_buy": true
+          }
+        },
+        "pickup_availability_NQrCtc": {
+          "type": "pickup_availability",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false,
+            "show_below_gallery": true
+          }
+        },
+        "more_information_4bztPC": {
+          "type": "more_information",
+          "settings": {
+            "text": "Description"
+          }
+        },
+        "image_4zNnKW": {
+          "type": "image",
+          "settings": {
+            "alignment": "start",
+            "width_mode": "custom",
+            "max_width": 300,
+            "mobile_max_width": 200
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "reviews_io_reviewsio_rating_output_nidHMU",
+        "price",
+        "offers_mxJmph",
+        "inventory_nWDjdw",
+        "payment_terms",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons_TQECc3",
+        "text_nAthy4",
+        "complementary_products",
+        "pickup_availability_NQrCtc",
+        "description",
+        "more_information_4bztPC",
+        "image_4zNnKW"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "container_size": "xl",
+        "product_info_size": 35,
+        "show_sticky_add_to_cart": true,
+        "center_basic_info": false,
+        "desktop_media_layout": "grid_2x_highlighted",
+        "desktop_media_grid_gap": 30,
+        "mobile_controls": "free_scroll",
+        "enable_media_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3
+      }
+    },
+    "featured_product_DeFDak": {
+      "type": "featured-product",
+      "blocks": {
+        "vendor_jPWGaQ": {
+          "type": "vendor",
+          "settings": {}
+        },
+        "title_yAyMjY": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h3"
+          }
+        },
+        "badges_9XiJN6": {
+          "type": "badges",
+          "settings": {}
+        },
+        "price_XbnMm3": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "rating_qrCheh": {
+          "type": "rating",
+          "settings": {
+            "show_empty": true,
+            "rating_mode": "rating"
+          }
+        },
+        "payment_terms_bnhr3m": {
+          "type": "payment_terms",
+          "settings": {}
+        },
+        "separator_XkGK8E": {
+          "type": "separator",
+          "settings": {}
+        },
+        "variant_picker_aaAj7m": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "selector_style": "block",
+            "swatch_selector_style": "swatch",
+            "variant_image_options": "",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector_BKRLVK": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_G6NHqi": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": true,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "pickup_availability_qPaUPC": {
+          "type": "pickup_availability",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor_jPWGaQ",
+        "title_yAyMjY",
+        "badges_9XiJN6",
+        "price_XbnMm3",
+        "rating_qrCheh",
+        "payment_terms_bnhr3m",
+        "separator_XkGK8E",
+        "variant_picker_aaAj7m",
+        "quantity_selector_BKRLVK",
+        "buy_buttons_G6NHqi",
+        "pickup_availability_qPaUPC"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "product": "arthur-beale-woollen-set-beerenberg-beanie-scarf",
+        "separate_section_with_border": true,
+        "container_size": "lg",
+        "product_info_size": 45,
+        "center_basic_info": false,
+        "desktop_media_layout": "carousel_dots",
+        "desktop_media_grid_gap": 30,
+        "mobile_controls": "dots",
+        "enable_media_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "subheading": "",
+        "title": "Why not get the full set?",
+        "content": ""
+      }
+    },
+    "171586931575b77568": {
+      "type": "apps",
+      "blocks": {
+        "reviews_io_reviewsio_polaris_rri7MH": {
+          "type": "shopify://apps/reviews-io/blocks/reviewsio-polaris/92a082e5-b297-4e88-b428-ac96cbc505f9",
+          "settings": {
+            "star": "#0d1e48",
+            "review_type": "product_review,store_review,questions",
+            "per_page": 16,
+            "primary_btn_bg_color": "#0d1e48",
+            "primary_btn_border_color": "#0d1e48",
+            "primary_btn_text_color": "#ffffff",
+            "secondary_btn_border_color": "#0d1e48",
+            "secondary_btn_text_color": "#0d1e48",
+            "border_color": "#000000",
+            "heading_text_color": "#0d1e48",
+            "heading_font": "poppins_n4",
+            "body_text_color": "#0d1e48",
+            "badge_icon_color": "#79bad3",
+            "badge_text_color": "#0d1e48",
+            "enable_rich_snippets": true,
+            "show_location": true,
+            "show_tab_selector": false,
+            "show_dates": true,
+            "show_avatar": false,
+            "enable_sentiment_analysis": false,
+            "enable_replies": false,
+            "widget_spacing": 0,
+            "capitalise_headers_and_buttons": false,
+            "show_review_title": false,
+            "default_sort": "highest_rating"
+          }
+        }
+      },
+      "block_order": [
+        "reviews_io_reviewsio_polaris_rri7MH"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "hide_product_information": false,
+        "stack_products": false,
+        "recommendations_count": 10,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "horizontal_spacing_factor": 1,
+        "vertical_spacing_factor": 1,
+        "subheading": "",
+        "title": "Related products",
+        "content": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "featured_product_DeFDak",
+    "171586931575b77568",
+    "related-products"
+  ]
+}

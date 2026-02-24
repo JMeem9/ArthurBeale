@@ -1,0 +1,338 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-banner": {
+      "type": "collection-banner",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "image": "shopify://shop_images/yacht-on-blue.jpg",
+        "image_size": "xs",
+        "allow_transparent_header": true,
+        "reveal": true,
+        "enable_parallax": true,
+        "show_image": true,
+        "show_collection_title": true,
+        "show_collection_description": true,
+        "show_breadcrumb": true,
+        "content_width": "xs",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "collection_list_XHDYnr": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_w8bipM": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "",
+            "collection": "sailing-smocks",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "SAILING SMOCKS",
+            "button_text": "View products",
+            "button_link": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_QJTKPM": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "",
+            "collection": "breton-tops-and-tee-shirts",
+            "image": "shopify://shop_images/tooo.webp",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "BRETON TOPS",
+            "button_text": "View products",
+            "button_link": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_GzgLY9": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "",
+            "collection": "shorts",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "SHORTS",
+            "button_text": "View products",
+            "button_link": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_w8bipM",
+        "collection_QJTKPM",
+        "collection_GzgLY9"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "image_size": "sm",
+        "show_text_outside": false,
+        "space_items": true,
+        "stack_collections": true,
+        "collections_per_row_desktop": 3,
+        "subheading": "",
+        "title": "",
+        "content": ""
+      }
+    },
+    "scrolling_content_wKkFwF": {
+      "type": "scrolling-content",
+      "blocks": {
+        "text_RD6wHM": {
+          "type": "text",
+          "settings": {
+            "text": "for every adventure"
+          }
+        },
+        "text_V9bkMe": {
+          "type": "text",
+          "settings": {
+            "text": "suppliers to seafarers, wayfarers, vagabonds & explorers for over 500 years"
+          }
+        }
+      },
+      "block_order": [
+        "text_RD6wHM",
+        "text_V9bkMe"
+      ],
+      "settings": {
+        "separate_section_with_border": true,
+        "scrolling_speed": 0.1,
+        "scroll_direction": "left",
+        "pause_on_hover": false,
+        "text_font": "heading",
+        "text_font_size_mobile": 10,
+        "text_font_size_desktop": 10,
+        "section_vertical_spacing_mobile": 10,
+        "section_vertical_spacing_desktop": 10,
+        "item_horizontal_spacing_mobile": 95,
+        "item_horizontal_spacing_desktop": 95,
+        "background": "",
+        "text_color": ""
+      }
+    },
+    "17599382034a0617ec": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_eed1633_rVrBG6": {
+          "type": "ai_gen_block_eed1633",
+          "settings": {
+            "title": "Filter by",
+            "title_alignment": "left",
+            "mobile_title_alignment": "center",
+            "title_size": 16,
+            "title_spacing": 8,
+            "show_product_count": true,
+            "show_all_button": true,
+            "all_button_text": "All",
+            "filter_1_enabled": true,
+            "filter_1_label": "Clothing",
+            "filter_1_type": "tag",
+            "filter_1_value": "Clothing",
+            "filter_2_enabled": true,
+            "filter_2_label": "Accessories",
+            "filter_2_type": "product_type",
+            "filter_2_value": "Accessories",
+            "filter_3_enabled": true,
+            "filter_3_label": "Sale",
+            "filter_3_type": "tag",
+            "filter_3_value": "sale",
+            "filter_4_enabled": false,
+            "filter_4_label": "",
+            "filter_4_type": "product_type",
+            "filter_4_value": "",
+            "filter_5_enabled": false,
+            "filter_5_label": "",
+            "filter_5_type": "product_type",
+            "filter_5_value": "",
+            "filter_6_enabled": false,
+            "filter_6_label": "",
+            "filter_6_type": "product_type",
+            "filter_6_value": "",
+            "filter_7_enabled": false,
+            "filter_7_label": "",
+            "filter_7_type": "product_type",
+            "filter_7_value": "",
+            "filter_8_enabled": false,
+            "filter_8_label": "",
+            "filter_8_type": "product_type",
+            "filter_8_value": "",
+            "button_alignment": "flex-start",
+            "mobile_button_alignment": "center",
+            "button_spacing": 8,
+            "button_font_size": 14,
+            "button_padding_vertical": 10,
+            "button_padding_horizontal": 16,
+            "button_border_width": 1,
+            "button_background": "#ffffff",
+            "button_text_color": "#0d1e48",
+            "button_border_color": "#0d1e48",
+            "button_hover_background": "#0d1e48",
+            "button_hover_text_color": "#ffffff",
+            "button_hover_border_color": "#0d1e48",
+            "button_active_background": "#0d1e48",
+            "button_active_text_color": "#ffffff",
+            "button_active_border_color": "#0d1e48",
+            "background_color": "#ffffff",
+            "text_color": "#0d1e48",
+            "section_padding": 40
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_eed1633_rVrBG6"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "color_scheme": "",
+        "hide_product_information": false,
+        "products_per_page": 48,
+        "products_per_row_mobile": "2",
+        "products_size_desktop": "medium",
+        "show_grid_mode_selector": true,
+        "horizontal_spacing_factor": 1,
+        "vertical_spacing_factor": 1,
+        "filter_layout": "drawer",
+        "quick_links_menu": "",
+        "show_sort_by": true,
+        "show_filters": true,
+        "show_results_count": false,
+        "show_filter_group_name": false,
+        "show_filter_values_count": true,
+        "open_filters_by_default": true
+      }
+    },
+    "rich_text_xKraxr": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_PLxVB8": {
+          "type": "heading",
+          "settings": {
+            "text": "{{ collection.metafields.custom.collection_title | metafield_text }}",
+            "heading_tag": "h4"
+          }
+        },
+        "richtext_pcjeXX": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>{{ collection.metafields.custom.collection_description | metafield_tag }}</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_PLxVB8",
+        "richtext_pcjeXX"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "content_width": "lg",
+        "text_position": "start",
+        "remove_vertical_spacing": false
+      }
+    },
+    "multi_column_VnbDL6": {
+      "type": "multi-column",
+      "blocks": {
+        "image_with_text_P3LMbq": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify://shop_images/shackleton-image_bc6024d3-d555-42a7-ac1a-369c564d7782.jpg",
+            "title": "Rich Heritage",
+            "heading_tag": "h3",
+            "content": "<p>With a history spanning over five centuries, Arthur Beale is steeped in tradition and expertise. Our craftsmanship and dedication to quality have been trusted by legendary explorers, from early Everest attempts to Polar expeditions led by icons like Sir Ernest Shackleton.</p>",
+            "link_url": "shopify://pages/about-us",
+            "link_text": "Read more about our history"
+          }
+        },
+        "image_with_text_RP9aJV": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify://shop_images/sheep-on-a-grassy-hillside.jpg",
+            "title": "Sustainability",
+            "heading_tag": "h3",
+            "content": "<p>At Arthur Beale, we hold a deep appreciation for traditional manufacturing techniques and a commitment to sustainability using natural materials. Embracing our heritage, we prioritize craftsmanship and quality, ensuring our products are made to last. By adhering to traditional methods, we honor the legacy of generations past while also minimizing our environmental impact. Our use of natural materials reflects our dedication to sustainability and responsible stewardship of the Earth's resources. Through these practices, we not only preserve traditional craftsmanship but also contribute to a more sustainable future for generations to come.</p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        },
+        "image_with_text_bXn7jX": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify://shop_images/London_Boat_Show_cropped_brighter-_thin_1f4a1ee5-180d-40e4-8a34-4607904a0b67.jpg",
+            "title": "Small Independent Company",
+            "heading_tag": "h3",
+            "content": "<p>By choosing Arthur Beale, you're supporting a rare independent company that's dedicated to preserving its heritage and continuing its legacy for generations to come.</p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        },
+        "image_with_text_iMARV7": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify://shop_images/a-persons-hands-knitting-with-white-wool_dae63930-c5d5-4048-875d-b054a2d1abd1.jpg",
+            "title": "Quality",
+            "heading_tag": "h3",
+            "content": "<p>We believe in investing in high-quality, durable products that are built to last. By choosing well-made items that stand the test of time, we reduce the need for frequent replacements and minimize our environmental footprint.</p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_P3LMbq",
+        "image_with_text_RP9aJV",
+        "image_with_text_bXn7jX",
+        "image_with_text_iMARV7"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "columns_per_row": 4,
+        "stack_on_mobile": true,
+        "overlap_image": false,
+        "content_alignment": "start",
+        "text_alignment": "start",
+        "spacing": "xs",
+        "subheading": "",
+        "title": "WHY ARTHUR BEALE?",
+        "content": ""
+      }
+    }
+  },
+  "order": [
+    "collection-banner",
+    "collection_list_XHDYnr",
+    "scrolling_content_wKkFwF",
+    "17599382034a0617ec",
+    "main",
+    "rich_text_xKraxr",
+    "multi_column_VnbDL6"
+  ]
+}

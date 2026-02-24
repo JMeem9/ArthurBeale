@@ -1,0 +1,412 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "icon_stroke_width": 1.3,
+    "section_vertical_spacing": "md",
+    "modal_color_scheme": "scheme-2",
+    "product_rating_color": "#ff694d",
+    "product_on_sale_accent": "#ff694d",
+    "product_sold_out_badge_background": "#efefef",
+    "product_custom_badge_background": "#0d1e48",
+    "success_color": "#307a07",
+    "warning_color": "#ed8a00",
+    "error_color": "#cb2b2b",
+    "heading_font": "poppins_n3",
+    "heading_letter_spacing": 18,
+    "text_font": "poppins_n3",
+    "text_font_size_desktop": 14,
+    "button_text_font": "body",
+    "button_letter_spacing": 18,
+    "stagger_products_apparition": true,
+    "round_color_swatches": true,
+    "color_swatch_config": "1: #FDF79E\n2: #F4DFA6\n3: #E9C684\n4: #D9B061\n25: #EEF5EE\n24: #E3D8AA\n26: #F1E7CC\n210: #E3D5A4\n40: #D1D7D7\n216: #B3C8CD\n212: #91A2AA\n18: #A5A9B2\n27: #BABCBB\n213: #838790\n214: #16171C\n217: #93CADF\n215: #52ACE1\n206: #577B87\n28: #204359\n7: #0B3A84\n29: #0C2F55\n8: #020514\n205: #040814\n48: #76B485\n6: #7AB14C\n30: #3E8672\n9: #387A4A\n31: #28616F\n218: #235121\n62: #1F4911\n72: #0F2415\n65: #0A0D06\n37: #F5B73C\n21: #DC3C28\n16: #A32A1B\n23: #220302\n33: #763E14\n11: #7F3114\n14: #662312\n35: #661D0E\n34: #372519\n12: #27100A\n13: #13090A\n19: #040507\n3248: #F8F5F0\n33124: #FFFBDB\n3101: #FDEFBB\n3126: #F6E9C7\n3242: #E8D9B2\n3201: #EDEBDE\n3125: #EDF0E5\n3243: #F8F4D7\n3253: #FDF4D8\n3140: #BDBBBC\n3212: #9D9D9D\n3221: #878787\n3107: #17487E\n3129: #0D2547\n3210: #1C192E\n3108: #100526\n3172: #193E1E\n3165: #102212\n3137: #F3A639\n3233: #87232C\n3123: #351A13\n3116: #C73524\n3119: #2D170C\n800: #F9FCF5\n804: #F8F1D5\n805: #E9F1E4\n841: #E1E1E1\n839: #EEE6CF\n803: #F6E5B9\n826: #ECDEC4\n831: #DAD4C8\n811: #A1A29A\n821: #585A57\n853: #337DAE\n852: #2466AD\n850: #062F6F\n854: #010C20\n859: #112D0E\n879: #030F05\n875: #020801\n814: #F4B03B\n842: #CE3825\n845: #AF2E1E\n856: #380804\n801: #000000\nDanube Blue E938: #143E69\nSapphire Blue B830: #0A3066\nSquall Blue A923: #7DC1CF\nAtlantic Grey F684: #8E8B8A\nMauritius Blue F991: #101A2E\nBounty J292: #791D11\nPlatinum A151: #B8BAB7\nWoodward Green A139: #163924\nCream A027: #F8E687\nMed. White A184: #F4F0ED\nIvory A187: #F7E9D0\nNorfolk Green A241: #2E6735\nRescue Orange A265: #EB522D\nFire Red A504: #CE3825\nSnow White B000: #FAF9F7\nOxford Blue B993: #0B1F44\nYellow S101: #F8CD41\nRochelle Red S299: #C53523\nLauderdale Blue S936: #1A5190\nDonegal Green T541: #113024\nBondi Blue 016: #3584BE\nJet Black Y999: #0F0E0B\nRustic Red Z501: #902417\nWhite YBA064: #FFFEF4\nBlack YBA067: #221E1F\nRed YBA069: #BE343E\nBlue YBA071: #3787BF\nGrey YBA072: #BCC1BD\nBlack RAL9005: #0E0E10\nPearl White RAL1013: #E3D9C6\nOrange RAL2004: #E2542C\nFire Red RAL3000: #A72B20\nSilver Grey RAL7001: #8C969D\nMahogany RAL8016: #4C2B20\nWhite RAL9010: #F1ECE1\nBlack (Flag): #342C25\nDark Blue (Flag): #293453\nLight Blue (Flag): #2F77AC\nSteel White (Flag): #E2E3DC\nRed (Flag): #7F3338\nBlack (Seajet): #000000\nNavy Blue (Seajet): #081F24\nMid Blue (Seajet): #2F7BC2\nRed (Seajet): #A42A1B\nDark Grey (Seajet): #5E666A\nRoyal Blue: #002366\nWine: #b11226\nBondi Blue U898: #0083BE\nWhite B000: #FFFEF9\nSquall Blue B923: #6AC7D3\nCream C089: #F7DD94\nGrey F684: #9DB3A9\nSand G009: #E9DCBC\nRed/Brown: #83100D\nAlpine White: #F8F1D5\nLight Oyster: #E9F1E4\nBlue Grey: #7791A0\nHeather Sky: #018AC0\nFrench Navy: #343E58\nBlack Welsh Mountain: #3A312F\nBlack Welsh Mountain (Brown): #3A312F\nEcru: #F3E9DF\nLight Welsh Grey: #d9d9d4\nDark Grey Natural: #626262\nDark Grey: #626262\nBreton Red: #902417\nBlue: #154c79\nBrown Cognac: #693e1f\nBrown Gum: #5A2F13\nDerby Tweed: #6d6762\nOatmeal: #a69789\nBlue Navy: #343E58\nNavy Blue: #343E58\nOff White/Anthracite: #f5efe4\nGrey Melange: #dbd4c5\nAnthracite: #39393d\nDark Navy: #0b1838\nLoden Green: #4f5751\nDark Grey/Natural: #544b47\nDark Blue Melange: #232854\nCorvette: #346aa3\nKielder: #93a6ba\nMarine: #142f4d\nDark Blue: #0a284a\nNatural Twist: #968E7F\nGunmetal: #888F8F\nSand: #E0B56F\nLight Grey: #d9d9d4\nHessian: #E0B56F\nEcru/Marine:ecrumarine.jpg\nMarine/Ecru:marineecru.jpg\nEcru/Persan:ecrupersan.png\nNavy Ecru:marineecru.jpg\nEcru Navy:ecrumarine.jpg\nMedoc: #A42A1B\nNoir: #000000\nMarine Print: #142f4d\nMiel Print: #F8CD41\nInk: #142f4d\nFlood: #16565C\nForest: #0D3819\nBronze: #C29604\nStainless Steel: #BEC2C2\nSteel: #BEC2C2\nBow: #BEC2C2\nRed OS25J: #BE343E\nGraphite OS25J: #2F3030\nVetiver: #536E52\nSkydiver: #3FB0E8\nPond: #ED7600\nEcru/Tuile/Bruyere: EcruTuileBruyere.png\nBlanc/Marine: ecrumarine.jpg\nOcean: #142f4d\nBlanc-Marine: ecrumarine.jpg\nBoussole: #F8CD41\nBlanc - Marine:ecrumarine.jpg\nBlanc - Chili:ecrupersan.png\nNight: #142f4d\nINK with pink details: #D694CB\nINK with blue details: #38B1B5\nPoppy: #661F14\nCameo: #B7DEE8\nArrowwood: #D9C24C\nGreen/Pink: #4A5249\nDeep Marine: #04041F\nGraphite: #292B2B\nBlack/Graphite: #292B2B\nChili/Ecru: chilliecru.png\nNavy/Ecume: navyecume.png\nEcume/Navy: ecumenavy.png\nBlack/Yellow Fluorescent: #292B2B\nBlue Nite: #22304A\nIndigo: #647DB0",
+    "product_image_aspect_ratio": "tall",
+    "show_secondary_image": false,
+    "product_color_display": "swatch",
+    "show_product_rating": false,
+    "show_product_rating_if_empty": false,
+    "show_quick_buy": true,
+    "show_sold_out_badge": true,
+    "show_discount": true,
+    "discount_mode": "percentage",
+    "cart_type": "drawer",
+    "cart_show_free_shipping_bar": true,
+    "cart_free_shipping_threshold": "75",
+    "favicon": "shopify://shop_images/Favicon-Arthur-Beale_0e8696f1-764f-4f87-ab84-1446eb48b58c.png",
+    "sections": {
+      "main-gift-card": {
+        "type": "main-gift-card",
+        "settings": {
+          "color_scheme": "",
+          "image": "shopify://shop_images/Gift_Token_brighter_151026_6dd2b936-e72a-4184-a070-dc9e7cb6e55c.jpg",
+          "show_qr_code": true
+        }
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "15316669992541710076": {
+        "type": "shopify://apps/reviews-io/blocks/reviewsio-rating-snippet/92a082e5-b297-4e88-b428-ac96cbc505f9",
+        "disabled": false,
+        "settings": {
+          "star": "#0d1e48",
+          "text_color": "#0d1e48",
+          "snippet_mode": "default",
+          "text": "Reviews",
+          "line_break": true,
+          "listen_for_changes": true,
+          "rating_without_brackets": false,
+          "format_review_count": false,
+          "show_popup": true,
+          "anchor_to_reviews_widget": true,
+          "show_empty_stars": false
+        }
+      },
+      "10830403595879607806": {
+        "type": "shopify://apps/reviews-io/blocks/reviewsio-core/92a082e5-b297-4e88-b428-ac96cbc505f9",
+        "disabled": false,
+        "settings": {
+          "url_key": "arthurbeale.co.uk",
+          "lang": "auto",
+          "enable_syndication": false
+        }
+      },
+      "2950567246721570496": {
+        "type": "shopify://apps/tabs-studio/blocks/global_embed_block/19980fb9-f2ca-4ada-ad36-c0364c3318b8",
+        "disabled": false,
+        "settings": {
+          "init_type": "fallback",
+          "init_selector": "",
+          "replace_contents": false,
+          "init_timing": "immediate",
+          "custom_script": "",
+          "custom_style": ""
+        }
+      },
+      "16274361319697914395": {
+        "type": "shopify://apps/reviews-io/blocks/reviewsio-floating/92a082e5-b297-4e88-b428-ac96cbc505f9",
+        "disabled": false,
+        "settings": {
+          "widget_id": "fFK6BN0CSGrnImu9",
+          "show_all": true,
+          "show_index": true,
+          "show_product": true,
+          "show_collection": true,
+          "show_cart": true
+        }
+      },
+      "1793219247286972479": {
+        "type": "shopify://apps/searchpie-seo-speed/blocks/sb-snippets/29f6c508-9bb9-4e93-9f98-b637b62f3552",
+        "disabled": false,
+        "settings": {}
+      },
+      "9901917232353999808": {
+        "type": "shopify://apps/buddha-mega-menu-navigation/blocks/megamenu/dbb4ce56-bf86-4830-9b3d-16efbef51c6f",
+        "disabled": false,
+        "settings": {}
+      },
+      "3140817623390692025": {
+        "type": "shopify://apps/na-age-verification/blocks/agechecker_y1K8NR3dvv/15fad4c9-4ba9-4c27-8e6c-1f214a81924f",
+        "disabled": false,
+        "settings": {}
+      },
+      "wholesale_gorilla": {
+        "type": "shopify://apps/wholesale-gorilla/blocks/wsg-header/c48d0487-dff9-41a4-94c8-ec6173fe8b8d",
+        "disabled": false,
+        "settings": {
+          "embed_bg_color": "#0d1e48",
+          "embed_text_color": "#ffffff"
+        }
+      },
+      "960020859857095800": {
+        "type": "shopify://apps/gdpr-cookie-consent/blocks/banner/58c0baa2-6cc1-480c-9ea6-38d6d559556a",
+        "disabled": false,
+        "settings": {}
+      },
+      "15683396631634586217": {
+        "type": "shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b",
+        "disabled": false,
+        "settings": {
+          "button_color": "#0d1e48",
+          "secondary_color": "#ffffff",
+          "ternary_color": "#6a6a6a",
+          "button_icon": "chat_bubble",
+          "button_text": "no_text",
+          "button_horizontal_position": "bottom_right",
+          "button_vertical_position": "lowest",
+          "greeting_message": ""
+        }
+      },
+      "6770548097779500122": {
+        "type": "shopify://apps/koala-upsells-gifts/blocks/gifts-embed/baf92dc5-8ffa-40c0-967e-57b74cddc9e3",
+        "disabled": false,
+        "settings": {}
+      }
+    },
+    "color_schemes": {
+      "scheme-1": {
+        "settings": {
+          "background": "#ffffff",
+          "background_gradient": "",
+          "text_color": "#0d1e48",
+          "primary_button_background": "#0d1e48",
+          "primary_button_text_color": "#ffffff",
+          "circle_button_background": "#ffffff",
+          "circle_button_icon": "#0d1e48"
+        }
+      },
+      "scheme-2": {
+        "settings": {
+          "background": "#0d1e48",
+          "background_gradient": "",
+          "text_color": "#ffffff",
+          "primary_button_background": "#ffffff",
+          "primary_button_text_color": "#0d1e48",
+          "circle_button_background": "#ffffff",
+          "circle_button_icon": "#0d1e48"
+        }
+      },
+      "scheme-3": {
+        "settings": {
+          "background": "#79bad3",
+          "background_gradient": "",
+          "text_color": "#ffffff",
+          "primary_button_background": "#ffffff",
+          "primary_button_text_color": "#0d1e48",
+          "circle_button_background": "#ffffff",
+          "circle_button_icon": "#0d1e48"
+        }
+      },
+      "scheme-4": {
+        "settings": {
+          "background": "rgba(0,0,0,0)",
+          "background_gradient": "",
+          "text_color": "#ffffff",
+          "primary_button_background": "#ffffff",
+          "primary_button_text_color": "#0d1e48",
+          "circle_button_background": "#ffffff",
+          "circle_button_icon": "#0d1e48"
+        }
+      },
+      "scheme-ed7e702c-9089-4a00-bfcb-b9d8df36d0bd": {
+        "settings": {
+          "background": "#fffff7",
+          "background_gradient": "",
+          "text_color": "#0d1e48",
+          "primary_button_background": "#0d1e48",
+          "primary_button_text_color": "#ffffff",
+          "circle_button_background": "#ffffff",
+          "circle_button_icon": "#0d1e48"
+        }
+      },
+      "scheme-ee993e07-9e5b-4d2c-b5dc-38416841f11b": {
+        "settings": {
+          "background": "#ff694d",
+          "background_gradient": "",
+          "text_color": "#ffffff",
+          "primary_button_background": "#0d1e48",
+          "primary_button_text_color": "#ffffff",
+          "circle_button_background": "#ffffff",
+          "circle_button_icon": "#0d1e48"
+        }
+      },
+      "scheme-ac173da9-ffbf-4cfd-ad97-e4bb1b46bf41": {
+        "settings": {
+          "background": "#ffffff",
+          "background_gradient": "",
+          "text_color": "#ff694d",
+          "primary_button_background": "#ff694d",
+          "primary_button_text_color": "#ffffff",
+          "circle_button_background": "#ffffff",
+          "circle_button_icon": "#0d1e48"
+        }
+      }
+    }
+  },
+  "presets": {
+    "Allure": {
+      "section_vertical_spacing": "md",
+      "heading_font": "univers_next_n4",
+      "heading_letter_spacing": 18,
+      "text_font": "univers_next_n4",
+      "text_font_size_desktop": 14,
+      "button_letter_spacing": 18,
+      "color_schemes": {
+        "scheme-1": {
+          "settings": {
+            "background": "#efefef",
+            "text_color": "#1c1c1c",
+            "primary_button_background": "#1c1c1c",
+            "primary_button_text_color": "#ffffff",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#1c1c1c"
+          }
+        },
+        "scheme-2": {
+          "settings": {
+            "background": "#ffffff",
+            "text_color": "#1c1c1c",
+            "primary_button_background": "#1c1c1c",
+            "primary_button_text_color": "#ffffff",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#1c1c1c"
+          }
+        },
+        "scheme-3": {
+          "settings": {
+            "background": "#1c1c1c",
+            "text_color": "#ffffff",
+            "primary_button_background": "#ffffff",
+            "primary_button_text_color": "#1c1c1c",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#1c1c1c"
+          }
+        },
+        "scheme-4": {
+          "settings": {
+            "background": "rgba(0,0,0,0)",
+            "text_color": "#ffffff",
+            "primary_button_background": "#ffffff",
+            "primary_button_text_color": "#1c1c1c",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#1c1c1c"
+          }
+        }
+      },
+      "success_color": "#307a07",
+      "warning_color": "#ed8a00",
+      "error_color": "#cb2b2b",
+      "product_rating_color": "#1c1c1c",
+      "product_on_sale_accent": "#e32c2b",
+      "product_sold_out_badge_background": "#efefef",
+      "product_custom_badge_background": "#1c1c1c"
+    },
+    "Couture": {
+      "section_vertical_spacing": "md",
+      "heading_font": "futura_n4",
+      "heading_letter_spacing": 18,
+      "text_font": "century_gothic_n4",
+      "text_font_size_desktop": 14,
+      "button_letter_spacing": 18,
+      "color_schemes": {
+        "scheme-1": {
+          "settings": {
+            "background": "#ffffff",
+            "text_color": "#5c5c5c",
+            "primary_button_background": "#5c5c5c",
+            "primary_button_text_color": "#ffffff",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#1c1c1c"
+          }
+        },
+        "scheme-2": {
+          "settings": {
+            "background": "#f3f3f3",
+            "text_color": "#5c5c5c",
+            "primary_button_background": "#5c5c5c",
+            "primary_button_text_color": "#ffffff",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#5c5c5c"
+          }
+        },
+        "scheme-3": {
+          "settings": {
+            "background": "#1c1c1c",
+            "text_color": "#ffffff",
+            "primary_button_background": "#ffffff",
+            "primary_button_text_color": "#1c1c1c",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#1c1c1c"
+          }
+        },
+        "scheme-4": {
+          "settings": {
+            "background": "rgba(0,0,0,0)",
+            "text_color": "#ffffff",
+            "primary_button_background": "#ffffff",
+            "primary_button_text_color": "#1c1c1c",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#1c1c1c"
+          }
+        }
+      },
+      "success_color": "#307a07",
+      "warning_color": "#ed8a00",
+      "error_color": "#cb2b2b",
+      "product_rating_color": "#1c1c1c",
+      "product_on_sale_accent": "#e32c2b",
+      "product_sold_out_badge_background": "#efefef",
+      "product_custom_badge_background": "#1c1c1c"
+    },
+    "Vogue": {
+      "section_vertical_spacing": "xs",
+      "heading_font": "din_neuzeit_grotesk_n3",
+      "heading_letter_spacing": 18,
+      "text_font": "futura_n4",
+      "text_font_size_desktop": 14,
+      "button_letter_spacing": 18,
+      "color_schemes": {
+        "scheme-1": {
+          "settings": {
+            "background": "#ffffff",
+            "text_color": "#303030",
+            "primary_button_background": "#f5db8b",
+            "primary_button_text_color": "#303030",
+            "circle_button_background": "#1c1c1c",
+            "circle_button_icon": "#f5db8b"
+          }
+        },
+        "scheme-2": {
+          "settings": {
+            "background": "#ffffff",
+            "text_color": "#303030",
+            "primary_button_background": "#f5db8b",
+            "primary_button_text_color": "#303030",
+            "circle_button_background": "#1c1c1c",
+            "circle_button_icon": "#f5db8b"
+          }
+        },
+        "scheme-3": {
+          "settings": {
+            "background": "#1c1c1c",
+            "text_color": "#ffffff",
+            "primary_button_background": "#ffffff",
+            "primary_button_text_color": "#1c1c1c",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#1c1c1c"
+          }
+        },
+        "scheme-4": {
+          "settings": {
+            "background": "rgba(0,0,0,0)",
+            "text_color": "#ffffff",
+            "primary_button_background": "#ffffff",
+            "primary_button_text_color": "#1c1c1c",
+            "circle_button_background": "#ffffff",
+            "circle_button_icon": "#1c1c1c"
+          }
+        }
+      },
+      "success_color": "#307a07",
+      "warning_color": "#ed8a00",
+      "error_color": "#cb2b2b",
+      "product_rating_color": "#1c1c1c",
+      "product_on_sale_accent": "#e32c2b",
+      "product_sold_out_badge_background": "#efefef",
+      "product_custom_badge_background": "#1c1c1c"
+    }
+  }
+}

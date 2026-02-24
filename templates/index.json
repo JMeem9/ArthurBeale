@@ -1,0 +1,554 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "video_JjRB94": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Pullover video-2-2.mp4",
+            "mobile_video": "shopify://files/videos/Pullover video (Mobile Video)-2.mp4",
+            "allow_sound": false,
+            "subheading": "",
+            "title": "",
+            "mobile_text_position": "place-self-end-center text-center",
+            "desktop_text_position": "sm:place-self-end-center sm:text-center",
+            "content_max_width": 1200,
+            "button_1_text": "",
+            "button_1_link": "shopify://collections/arthur-beale-jumpers",
+            "button_1_style": "outline",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "video_JjRB94"
+      ],
+      "settings": {
+        "allow_transparent_header": true,
+        "show_next_section_button": false,
+        "media_size": "fill",
+        "show_initial_transition": true,
+        "autoplay": false,
+        "autoplay_pause_on_video": true,
+        "cycle_speed": 5,
+        "background": "#000000",
+        "controls_color": "#ffffff"
+      }
+    },
+    "collection-list": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_iKJX9m": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "scheme-4",
+            "collection": "",
+            "image": "shopify://shop_images/ArthurBeale_-0289.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "VALENTINE'S OFFER",
+            "title": "BUY ONE ARTHUR BEALE PULLOVER, GET THE SECOND 30% OFF",
+            "button_text": "shop now",
+            "button_link": "shopify://collections/arthur-beale-jumpers",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_arRLrY": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "color_scheme": "scheme-4",
+            "collection": "",
+            "image": "shopify://shop_images/1_83fc8892-940e-4ab0-8040-30050d6f4318.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "BUILD YOUR OWN KNITWEAR BUNDLE",
+            "button_text": "build now",
+            "button_link": "shopify://products/arthur-beale-knitwear-bundle-mens",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_zPTbj6": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "scheme-4",
+            "collection": "bamboo-base-layers",
+            "image": "shopify://shop_images/TOR-4.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "NEW IN",
+            "title": "BAMBOO BASE LAYERS",
+            "button_text": "SHOP NOW",
+            "button_link": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection-4": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "color_scheme": "",
+            "collection": "",
+            "image": "shopify://shop_images/tooo.webp",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "SAINT JAMES SALE 20% OFF",
+            "button_text": "SHOP NOW",
+            "button_link": "shopify://collections/saint-james",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection-2": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "",
+            "collection": "",
+            "image": "shopify://shop_images/ARTHURBEALE2023-8947.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "up to 70% off clothing",
+            "title": "sale",
+            "button_text": "explore",
+            "button_link": "shopify://collections/clearance",
+            "overlay_color": "#000000",
+            "overlay_opacity": 43
+          }
+        },
+        "collection_hKYaqU": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "color_scheme": "scheme-4",
+            "collection": "arthur-beale-x-national-maritime-museum-greenwich",
+            "image": "shopify://shop_images/Photoroom_20251016_125718.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "UNIQUE AND COVETED",
+            "title": "stocking fillers",
+            "button_text": "DISCOVER",
+            "button_link": "shopify://collections/stocking-fillers",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "",
+            "collection": "",
+            "image": "shopify://shop_images/KateJamieson.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "the arthur beale 2025",
+            "title": "Photo competition",
+            "button_text": "see more",
+            "button_link": "shopify://blogs/blog/the-arthur-beale-photography-competition-2025",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection-3": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "color_scheme": "",
+            "collection": "",
+            "image": "shopify://shop_images/ARTHURBEALE2023-9034.jpg",
+            "expand_collection": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "NAUTICAL CLASSICS",
+            "title": "WOMEN'S CLOTHING",
+            "button_text": "shop now",
+            "button_link": "shopify://collections/womens-clothing",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_iKJX9m",
+        "collection_arRLrY",
+        "collection_zPTbj6",
+        "collection-4",
+        "collection-2",
+        "collection_hKYaqU",
+        "collection-1",
+        "collection-3"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "image_size": "xs",
+        "show_text_outside": false,
+        "space_items": false,
+        "stack_collections": true,
+        "collections_per_row_desktop": 4,
+        "subheading": "",
+        "title": "",
+        "content": ""
+      }
+    },
+    "featured_collections_fEVmVE": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_b3mzQX": {
+          "type": "collection",
+          "settings": {
+            "collection": "gift-ideas",
+            "products_count": 8,
+            "title": "Winter essentials",
+            "link_url": "",
+            "link_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_b3mzQX"
+      ],
+      "name": "t:sections.featured_collections.presets.featured_collections.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "hide_product_information": false,
+        "stack_products": false,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "horizontal_spacing_factor": 1,
+        "vertical_spacing_factor": 1,
+        "subheading": ""
+      }
+    },
+    "image_with_text_wdwLJ3": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_GyyjwM": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "heading_CW7K6P": {
+          "type": "heading",
+          "settings": {
+            "text": "BUILD YOUR OWN KNITWEAR BUNDLE",
+            "heading_tag": "h1"
+          }
+        },
+        "richtext_kntNqB": {
+          "type": "richtext",
+          "settings": {
+            "content": "<h5><strong>BUY 2 PRODUCTS - SAVE 10%</strong></h5><h5><strong>BUY 3 PRODUCTS - SAVE 15%</strong></h5><h5><strong>BUY 4 PRODUCTS - SAVE 20%</strong></h5>"
+          }
+        },
+        "button_JLUYnT": {
+          "type": "button",
+          "settings": {
+            "style": "solid",
+            "text": "BUILD NOW",
+            "url": "shopify://products/arthur-beale-knitwear-bundle-mens",
+            "background": "",
+            "text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "subheading_GyyjwM",
+        "heading_CW7K6P",
+        "richtext_kntNqB",
+        "button_JLUYnT"
+      ],
+      "name": "t:sections.image_with_text.presets.image_with_text.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "image": "shopify://shop_images/2_93ff4080-7529-4338-88bf-5f4523b62b1f.jpg",
+        "reveal_on_scroll": true,
+        "image_position": "start",
+        "content_width": "sm",
+        "remove_vertical_spacing": true
+      }
+    },
+    "multiple_media_with_text_yGJxei": {
+      "type": "multiple-media-with-text",
+      "blocks": {
+        "image_nnhAdm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/edPBO317.gear_tested.arthurbealejumpermain_futureowns.jpg",
+            "rotation": 0
+          }
+        },
+        "image_ki7eLC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ed20250429_112413.jpg",
+            "rotation": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_nnhAdm",
+        "image_ki7eLC"
+      ],
+      "name": "t:sections.multiple_media_with_text.presets.multiple_media_with_text.name",
+      "settings": {
+        "color_scheme": "",
+        "reveal_on_scroll": true,
+        "separate_section_with_border": true,
+        "media_position_desktop": "before_text",
+        "media_position_mobile": "before_text",
+        "media_layout": "overlap",
+        "media_alignment": "center",
+        "media_alignment_offset": 0,
+        "media_mobile_alignment_offset": 0,
+        "text_alignment": "center",
+        "subheading": "tried and tested",
+        "title": "Practical Boat Owner Says...",
+        "content": "<p>\"The Submariner jumper is chunky and thick, and once on, it is extremely cosy...The Maritime balaclava is soft to the touch, and the wool didn’t make my face itch while wearing it. It is very effective!\"</p>",
+        "button_1_text": "Read the full review",
+        "button_1_link": "https://www.pbo.co.uk/reviews/clothing/is-this-the-cosiest-submariner-jumper",
+        "button_1_style": "solid",
+        "button_2_text": "",
+        "button_2_link": "",
+        "button_2_style": "solid"
+      }
+    },
+    "17158685588d93bd1e": {
+      "type": "apps",
+      "blocks": {
+        "reviews_io_reviewsio_card_carousel_zVgMzd": {
+          "type": "shopify://apps/reviews-io/blocks/reviewsio-card-carousel/92a082e5-b297-4e88-b428-ac96cbc505f9",
+          "settings": {
+            "star": "#0d1e48",
+            "review_type": "company",
+            "reviews_shown": 20,
+            "header_bg_colour": "#0d1e48",
+            "header_colour": "#ffffff",
+            "header_star_colour": "#ffffff",
+            "heading_text_colour": "#0d1e48",
+            "heading_font": "poppins_n4",
+            "body_text_colour": "#0d1e48",
+            "badge_icon_colour": "#79bad3",
+            "badge_text_colour": "#0d1e48",
+            "bg_start_colour": "#f5f5f5",
+            "bg_end_colour": "#ffffff",
+            "item_border_width": "0px",
+            "item_border_colour": "#000000",
+            "item_border_radius": "0px",
+            "item_shadow_size": "10px",
+            "item_shadow_colour": "#000000",
+            "enable_rich_snippets": false,
+            "disable_same_customer": false,
+            "logo_colour": "var(--logo-inverted)"
+          }
+        }
+      },
+      "block_order": [
+        "reviews_io_reviewsio_card_carousel_zVgMzd"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true
+      }
+    },
+    "before-after": {
+      "type": "before-after",
+      "blocks": {
+        "before": {
+          "type": "before",
+          "settings": {
+            "color_scheme": "",
+            "image": "shopify://shop_images/shackleton-image_0c9eec5f-352d-483b-b44f-c7f5c8a81f4c.jpg",
+            "text": "1900",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link"
+          }
+        },
+        "after": {
+          "type": "after",
+          "settings": {
+            "color_scheme": "",
+            "image": "shopify://shop_images/ArthurBeale-7683.jpg",
+            "text": "2024",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link"
+          }
+        }
+      },
+      "block_order": [
+        "before",
+        "after"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "subheading": "",
+        "title": "SUPPLIERS TO GENERATIONS OF EXPLORERS",
+        "content": "",
+        "cursor_direction": "horizontal",
+        "cursor_initial_position": 50,
+        "cursor_background": "#ffffff",
+        "cursor_arrows_color": "#000000"
+      }
+    },
+    "image-with-text-scroll": {
+      "type": "images-with-text-scroll",
+      "blocks": {
+        "item-1": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify://shop_images/ArthurBeale-0813.jpg",
+            "subheading": "",
+            "title": "WINTER KNITS",
+            "content": "<p>Built for brisk days and deep-winter evenings, our pullovers deliver warmth and ease no matter how low the temperature drops.</p>",
+            "link_text": "shop pullovers",
+            "link_url": "shopify://collections/arthur-beale-jumpers",
+            "link_style": "solid"
+          }
+        },
+        "item-2": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify://shop_images/ArthurBeale-3016.jpg",
+            "subheading": "",
+            "title": "100% British Wool",
+            "content": "<p>Wool is the perfect material year round as it is naturally breathable and rarely needs laundering. Our woollen jumpers will naturally wick away moisture & keep your body temperature regulated.</p>",
+            "link_text": "shop PULLOVERS",
+            "link_url": "shopify://collections/arthur-beale-jumpers",
+            "link_style": "solid"
+          }
+        },
+        "item-3": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify://shop_images/ArthurBeale-7704_e8bf5b3e-464d-4385-9475-8391611b9f71.jpg",
+            "subheading": "",
+            "title": "Timeless nautical classics",
+            "content": "<p>We draw from our 500 year archive for the cut and design of all our jumpers, ensuring a timeless piece of clothing which will last you a lifetime</p>",
+            "link_text": "shop the full range",
+            "link_url": "shopify://collections/pullovers",
+            "link_style": "solid"
+          }
+        }
+      },
+      "block_order": [
+        "item-1",
+        "item-2",
+        "item-3"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "image_position": "start",
+        "text_alignment": "center",
+        "heading_tag": "h3",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "image_size": "auto",
+        "subheading": "",
+        "title": "Get 10% off your first purchase of anything Arthur Beale brand",
+        "content": "<p>Simply sign up to our mailing list, where you will receive our monthly newsletter and exclusive offers straight to your inbox. </p>",
+        "button_text": "Subscribe",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "featured_collections_w6yTnG": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_VmikCk": {
+          "type": "collection",
+          "settings": {
+            "collection": "clearance",
+            "products_count": 8,
+            "title": "",
+            "link_url": "",
+            "link_text": "View all"
+          }
+        }
+      },
+      "block_order": [
+        "collection_VmikCk"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "separate_section_with_border": true,
+        "hide_product_information": false,
+        "stack_products": false,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "horizontal_spacing_factor": 1,
+        "vertical_spacing_factor": 1,
+        "subheading": "great savings"
+      }
+    },
+    "blog-posts": {
+      "type": "blog-posts",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "blog": "blog",
+        "posts_count": 3,
+        "stack_on_mobile": true,
+        "show_category": true,
+        "show_excerpt": true,
+        "show_read_more": true,
+        "subheading": "All the latest from Arthur Beale",
+        "title": "The Log",
+        "content": "",
+        "button_link": "",
+        "button_text": "View all"
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "collection-list",
+    "featured_collections_fEVmVE",
+    "image_with_text_wdwLJ3",
+    "multiple_media_with_text_yGJxei",
+    "17158685588d93bd1e",
+    "before-after",
+    "image-with-text-scroll",
+    "newsletter",
+    "featured_collections_w6yTnG",
+    "blog-posts"
+  ]
+}

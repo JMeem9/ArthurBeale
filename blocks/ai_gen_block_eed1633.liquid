@@ -1,0 +1,787 @@
+{% doc %}
+  @prompt
+    a filter section using buttons as quick filters to naviagte a collection easier. Like a collection navigation bar.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-collection-filter-{{ ai_gen_id }} {
+    padding: {{ block.settings.section_padding }}px 0;
+    background-color: {{ block.settings.background_color }};
+  }
+
+  .ai-collection-filter__container-{{ ai_gen_id }} {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .ai-collection-filter__title-{{ ai_gen_id }} {
+    font-family: {{ settings.heading_font.family }}, {{ settings.heading_font.fallback_families }};
+    font-weight: {{ settings.heading_font.weight }};
+    font-size: {{ block.settings.title_size }}px;
+    color: {{ block.settings.text_color }};
+    margin: 0 0 {{ block.settings.title_spacing }}px;
+    text-transform: {{ settings.heading_text_transform }};
+    letter-spacing: {{ settings.heading_letter_spacing }}%;
+    text-align: {{ block.settings.title_alignment }};
+  }
+
+  .ai-collection-filter__buttons-{{ ai_gen_id }} {
+    display: flex;
+    flex-wrap: wrap;
+    gap: {{ block.settings.button_spacing }}px;
+    justify-content: {{ block.settings.button_alignment }};
+    align-items: center;
+  }
+
+  .ai-collection-filter__button-{{ ai_gen_id }} {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: {{ block.settings.button_padding_vertical }}px {{ block.settings.button_padding_horizontal }}px;
+    background-color: {{ block.settings.button_background }};
+    color: {{ block.settings.button_text_color }};
+    border: {{ block.settings.button_border_width }}px solid {{ block.settings.button_border_color }};
+    border-radius: {{ settings.button_border_radius }}px;
+    text-decoration: none;
+    font-family: {% if settings.button_text_font == 'heading' %}{{ settings.heading_font.family }}, {{ settings.heading_font.fallback_families }}{% else %}{{ settings.text_font.family }}, {{ settings.text_font.fallback_families }}{% endif %};
+    font-weight: {% if settings.button_text_font == 'heading' %}{{ settings.heading_font.weight }}{% else %}{{ settings.text_font.weight }}{% endif %};
+    font-size: {{ block.settings.button_font_size }}px;
+    text-transform: {{ settings.button_text_transform }};
+    letter-spacing: {{ settings.button_letter_spacing }}%;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .ai-collection-filter__button-{{ ai_gen_id }}:hover {
+    background-color: {{ block.settings.button_hover_background }};
+    color: {{ block.settings.button_hover_text_color }};
+    border-color: {{ block.settings.button_hover_border_color }};
+    transform: translateY(-1px);
+  }
+
+  .ai-collection-filter__button-{{ ai_gen_id }}.active {
+    background-color: {{ block.settings.button_active_background }};
+    color: {{ block.settings.button_active_text_color }};
+    border-color: {{ block.settings.button_active_border_color }};
+  }
+
+  .ai-collection-filter__button-{{ ai_gen_id }}.active:hover {
+    background-color: {{ block.settings.button_active_background }};
+    color: {{ block.settings.button_active_text_color }};
+    border-color: {{ block.settings.button_active_border_color }};
+    transform: none;
+  }
+
+  .ai-collection-filter__count-{{ ai_gen_id }} {
+    font-size: {{ block.settings.button_font_size | times: 0.85 }}px;
+    opacity: 0.8;
+    margin-left: 6px;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-collection-filter__container-{{ ai_gen_id }} {
+      padding: 0 15px;
+    }
+
+    .ai-collection-filter__buttons-{{ ai_gen_id }} {
+      gap: {{ block.settings.button_spacing | times: 0.75 }}px;
+      justify-content: {{ block.settings.mobile_button_alignment }};
+    }
+
+    .ai-collection-filter__button-{{ ai_gen_id }} {
+      padding: {{ block.settings.button_padding_vertical | times: 0.8 }}px {{ block.settings.button_padding_horizontal | times: 0.8 }}px;
+      font-size: {{ block.settings.button_font_size | times: 0.9 }}px;
+    }
+
+    .ai-collection-filter__title-{{ ai_gen_id }} {
+      font-size: {{ block.settings.title_size | times: 0.85 }}px;
+      text-align: {{ block.settings.mobile_title_alignment }};
+    }
+  }
+{% endstyle %}
+
+<collection-filter-{{ ai_gen_id }}
+  class="ai-collection-filter-{{ ai_gen_id }}"
+  {{ block.shopify_attributes }}
+>
+  <div class="ai-collection-filter__container-{{ ai_gen_id }}">
+    {% if block.settings.title != blank %}
+      <h2 class="ai-collection-filter__title-{{ ai_gen_id }}">{{ block.settings.title }}</h2>
+    {% endif %}
+
+    <div class="ai-collection-filter__buttons-{{ ai_gen_id }}">
+      {% if block.settings.show_all_button %}
+        <a
+          href="{{ collection.url }}"
+          class="ai-collection-filter__button-{{ ai_gen_id }} {% unless request.path contains '/collections/' and request.path contains '?' %}active{% endunless %}"
+          data-filter="all"
+        >
+          {{ block.settings.all_button_text }}
+          {% if block.settings.show_product_count %}
+            <span class="ai-collection-filter__count-{{ ai_gen_id }}">({{ collection.products_count }})</span>
+          {% endif %}
+        </a>
+      {% endif %}
+
+      {% for i in (1..8) %}
+        {% liquid
+          assign filter_enabled_key = 'filter_' | append: i | append: '_enabled'
+          assign filter_label_key = 'filter_' | append: i | append: '_label'
+          assign filter_type_key = 'filter_' | append: i | append: '_type'
+          assign filter_value_key = 'filter_' | append: i | append: '_value'
+
+          assign filter_enabled = block.settings[filter_enabled_key]
+          assign filter_label = block.settings[filter_label_key]
+          assign filter_type = block.settings[filter_type_key]
+          assign filter_value = block.settings[filter_value_key]
+        %}
+
+        {% if filter_enabled and filter_label != blank and filter_value != blank %}
+          {% liquid
+            case filter_type
+              when 'product_type'
+                assign filter_url = collection.url | append: '?filter.p.product_type=' | append: filter_value | url_encode
+                assign current_filter = request.query_parameters['filter.p.product_type']
+                if current_filter == filter_value
+                  assign is_active = true
+                else
+                  assign is_active = false
+                endif
+                assign product_count = collection.products | where: 'type', filter_value | size
+              when 'vendor'
+                assign filter_url = collection.url | append: '?filter.p.vendor=' | append: filter_value | url_encode
+                assign current_filter = request.query_parameters['filter.p.vendor']
+                if current_filter == filter_value
+                  assign is_active = true
+                else
+                  assign is_active = false
+                endif
+                assign product_count = collection.products | where: 'vendor', filter_value | size
+              when 'tag'
+                assign filter_url = collection.url | append: '?filter.p.tag=' | append: filter_value | url_encode
+                assign current_filter = request.query_parameters['filter.p.tag']
+                if current_filter == filter_value
+                  assign is_active = true
+                else
+                  assign is_active = false
+                endif
+                assign product_count = collection.products | where: 'tags', filter_value | size
+              when 'availability'
+                if filter_value == 'in_stock'
+                  assign filter_url = collection.url | append: '?filter.v.availability=1'
+                  assign current_filter = request.query_parameters['filter.v.availability']
+                  if current_filter == '1'
+                    assign is_active = true
+                  else
+                    assign is_active = false
+                  endif
+                  assign product_count = collection.products | where: 'available' | size
+                else
+                  assign filter_url = collection.url | append: '?filter.v.availability=0'
+                  assign current_filter = request.query_parameters['filter.v.availability']
+                  if current_filter == '0'
+                    assign is_active = true
+                  else
+                    assign is_active = false
+                  endif
+                  assign available_products = collection.products | where: 'available'
+                  assign product_count = collection.products_count | minus: available_products.size
+                endif
+              when 'price_range'
+                assign price_parts = filter_value | split: '-'
+                assign min_price = price_parts[0] | times: 100
+                assign max_price = price_parts[1] | times: 100
+                assign filter_url = collection.url | append: '?filter.v.price.gte=' | append: min_price | append: '&filter.v.price.lte=' | append: max_price
+                assign current_min = request.query_parameters['filter.v.price.gte']
+                assign current_max = request.query_parameters['filter.v.price.lte']
+                if current_min == min_price and current_max == max_price
+                  assign is_active = true
+                else
+                  assign is_active = false
+                endif
+                assign product_count = 0
+                for product in collection.products
+                  if product.price >= min_price and product.price <= max_price
+                    assign product_count = product_count | plus: 1
+                  endif
+                endfor
+            endcase
+          %}
+
+          <a
+            href="{{ filter_url }}"
+            class="ai-collection-filter__button-{{ ai_gen_id }} {% if is_active %}active{% endif %}"
+            data-filter="{{ filter_type }}"
+            data-value="{{ filter_value }}"
+          >
+            {{ filter_label }}
+            {% if block.settings.show_product_count %}
+              <span class="ai-collection-filter__count-{{ ai_gen_id }}">({{ product_count }})</span>
+            {% endif %}
+          </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</collection-filter-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class CollectionFilter{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+      }
+
+      connectedCallback() {
+        this.buttons = this.querySelectorAll('.ai-collection-filter__button-{{ ai_gen_id }}');
+        this.setupEventListeners();
+      }
+
+      setupEventListeners() {
+        this.buttons.forEach(button => {
+          button.addEventListener('click', (e) => {
+            if (button.dataset.filter === 'all') {
+              this.clearActiveStates();
+              button.classList.add('active');
+            } else {
+              this.clearActiveStates();
+              button.classList.add('active');
+            }
+          });
+        });
+      }
+
+      clearActiveStates() {
+        this.buttons.forEach(btn => btn.classList.remove('active'));
+      }
+    }
+
+    customElements.define('collection-filter-{{ ai_gen_id }}', CollectionFilter{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Collection filter bar",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "General"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Filter by"
+    },
+    {
+      "type": "select",
+      "id": "title_alignment",
+      "label": "Title alignment",
+      "options": [
+        { "value": "left", "label": "Left" },
+        { "value": "center", "label": "Center" },
+        { "value": "right", "label": "Right" }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "select",
+      "id": "mobile_title_alignment",
+      "label": "Mobile title alignment",
+      "options": [
+        { "value": "left", "label": "Left" },
+        { "value": "center", "label": "Center" },
+        { "value": "right", "label": "Right" }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 14,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Title size",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "title_spacing",
+      "min": 0,
+      "max": 40,
+      "step": 4,
+      "unit": "px",
+      "label": "Title bottom spacing",
+      "default": 16
+    },
+    {
+      "type": "checkbox",
+      "id": "show_product_count",
+      "label": "Show product count",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "All products button"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_all_button",
+      "label": "Show all products button",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "all_button_text",
+      "label": "All products button text",
+      "default": "All"
+    },
+    {
+      "type": "header",
+      "content": "Filter 1"
+    },
+    {
+      "type": "checkbox",
+      "id": "filter_1_enabled",
+      "label": "Enable filter 1",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "filter_1_label",
+      "label": "Filter label",
+      "default": "Clothing"
+    },
+    {
+      "type": "select",
+      "id": "filter_1_type",
+      "label": "Filter type",
+      "options": [
+        { "value": "product_type", "label": "Product type" },
+        { "value": "vendor", "label": "Vendor" },
+        { "value": "tag", "label": "Tag" },
+        { "value": "availability", "label": "Availability" },
+        { "value": "price_range", "label": "Price range" }
+      ],
+      "default": "product_type"
+    },
+    {
+      "type": "text",
+      "id": "filter_1_value",
+      "label": "Filter value",
+      "info": "For product type/vendor/tag: enter exact value. For availability: 'in_stock' or 'out_of_stock'. For price range: 'min-max' (e.g., '10-50')",
+      "default": "Clothing"
+    },
+    {
+      "type": "header",
+      "content": "Filter 2"
+    },
+    {
+      "type": "checkbox",
+      "id": "filter_2_enabled",
+      "label": "Enable filter 2",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "filter_2_label",
+      "label": "Filter label",
+      "default": "Accessories"
+    },
+    {
+      "type": "select",
+      "id": "filter_2_type",
+      "label": "Filter type",
+      "options": [
+        { "value": "product_type", "label": "Product type" },
+        { "value": "vendor", "label": "Vendor" },
+        { "value": "tag", "label": "Tag" },
+        { "value": "availability", "label": "Availability" },
+        { "value": "price_range", "label": "Price range" }
+      ],
+      "default": "product_type"
+    },
+    {
+      "type": "text",
+      "id": "filter_2_value",
+      "label": "Filter value",
+      "default": "Accessories"
+    },
+    {
+      "type": "header",
+      "content": "Filter 3"
+    },
+    {
+      "type": "checkbox",
+      "id": "filter_3_enabled",
+      "label": "Enable filter 3",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "filter_3_label",
+      "label": "Filter label",
+      "default": "Sale"
+    },
+    {
+      "type": "select",
+      "id": "filter_3_type",
+      "label": "Filter type",
+      "options": [
+        { "value": "product_type", "label": "Product type" },
+        { "value": "vendor", "label": "Vendor" },
+        { "value": "tag", "label": "Tag" },
+        { "value": "availability", "label": "Availability" },
+        { "value": "price_range", "label": "Price range" }
+      ],
+      "default": "tag"
+    },
+    {
+      "type": "text",
+      "id": "filter_3_value",
+      "label": "Filter value",
+      "default": "sale"
+    },
+    {
+      "type": "header",
+      "content": "Filter 4"
+    },
+    {
+      "type": "checkbox",
+      "id": "filter_4_enabled",
+      "label": "Enable filter 4",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "filter_4_label",
+      "label": "Filter label"
+    },
+    {
+      "type": "select",
+      "id": "filter_4_type",
+      "label": "Filter type",
+      "options": [
+        { "value": "product_type", "label": "Product type" },
+        { "value": "vendor", "label": "Vendor" },
+        { "value": "tag", "label": "Tag" },
+        { "value": "availability", "label": "Availability" },
+        { "value": "price_range", "label": "Price range" }
+      ],
+      "default": "product_type"
+    },
+    {
+      "type": "text",
+      "id": "filter_4_value",
+      "label": "Filter value"
+    },
+    {
+      "type": "header",
+      "content": "Filter 5"
+    },
+    {
+      "type": "checkbox",
+      "id": "filter_5_enabled",
+      "label": "Enable filter 5",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "filter_5_label",
+      "label": "Filter label"
+    },
+    {
+      "type": "select",
+      "id": "filter_5_type",
+      "label": "Filter type",
+      "options": [
+        { "value": "product_type", "label": "Product type" },
+        { "value": "vendor", "label": "Vendor" },
+        { "value": "tag", "label": "Tag" },
+        { "value": "availability", "label": "Availability" },
+        { "value": "price_range", "label": "Price range" }
+      ],
+      "default": "product_type"
+    },
+    {
+      "type": "text",
+      "id": "filter_5_value",
+      "label": "Filter value"
+    },
+    {
+      "type": "header",
+      "content": "Filter 6"
+    },
+    {
+      "type": "checkbox",
+      "id": "filter_6_enabled",
+      "label": "Enable filter 6",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "filter_6_label",
+      "label": "Filter label"
+    },
+    {
+      "type": "select",
+      "id": "filter_6_type",
+      "label": "Filter type",
+      "options": [
+        { "value": "product_type", "label": "Product type" },
+        { "value": "vendor", "label": "Vendor" },
+        { "value": "tag", "label": "Tag" },
+        { "value": "availability", "label": "Availability" },
+        { "value": "price_range", "label": "Price range" }
+      ],
+      "default": "product_type"
+    },
+    {
+      "type": "text",
+      "id": "filter_6_value",
+      "label": "Filter value"
+    },
+    {
+      "type": "header",
+      "content": "Filter 7"
+    },
+    {
+      "type": "checkbox",
+      "id": "filter_7_enabled",
+      "label": "Enable filter 7",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "filter_7_label",
+      "label": "Filter label"
+    },
+    {
+      "type": "select",
+      "id": "filter_7_type",
+      "label": "Filter type",
+      "options": [
+        { "value": "product_type", "label": "Product type" },
+        { "value": "vendor", "label": "Vendor" },
+        { "value": "tag", "label": "Tag" },
+        { "value": "availability", "label": "Availability" },
+        { "value": "price_range", "label": "Price range" }
+      ],
+      "default": "product_type"
+    },
+    {
+      "type": "text",
+      "id": "filter_7_value",
+      "label": "Filter value"
+    },
+    {
+      "type": "header",
+      "content": "Filter 8"
+    },
+    {
+      "type": "checkbox",
+      "id": "filter_8_enabled",
+      "label": "Enable filter 8",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "filter_8_label",
+      "label": "Filter label"
+    },
+    {
+      "type": "select",
+      "id": "filter_8_type",
+      "label": "Filter type",
+      "options": [
+        { "value": "product_type", "label": "Product type" },
+        { "value": "vendor", "label": "Vendor" },
+        { "value": "tag", "label": "Tag" },
+        { "value": "availability", "label": "Availability" },
+        { "value": "price_range", "label": "Price range" }
+      ],
+      "default": "product_type"
+    },
+    {
+      "type": "text",
+      "id": "filter_8_value",
+      "label": "Filter value"
+    },
+    {
+      "type": "header",
+      "content": "Button layout"
+    },
+    {
+      "type": "select",
+      "id": "button_alignment",
+      "label": "Button alignment",
+      "options": [
+        { "value": "flex-start", "label": "Left" },
+        { "value": "center", "label": "Center" },
+        { "value": "flex-end", "label": "Right" }
+      ],
+      "default": "flex-start"
+    },
+    {
+      "type": "select",
+      "id": "mobile_button_alignment",
+      "label": "Mobile button alignment",
+      "options": [
+        { "value": "flex-start", "label": "Left" },
+        { "value": "center", "label": "Center" },
+        { "value": "flex-end", "label": "Right" }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "range",
+      "id": "button_spacing",
+      "min": 4,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Button spacing",
+      "default": 8
+    },
+    {
+      "type": "header",
+      "content": "Button style"
+    },
+    {
+      "type": "range",
+      "id": "button_font_size",
+      "min": 12,
+      "max": 18,
+      "step": 1,
+      "unit": "px",
+      "label": "Button font size",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "button_padding_vertical",
+      "min": 6,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Button vertical padding",
+      "default": 10
+    },
+    {
+      "type": "range",
+      "id": "button_padding_horizontal",
+      "min": 12,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Button horizontal padding",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "button_border_width",
+      "min": 0,
+      "max": 4,
+      "step": 1,
+      "unit": "px",
+      "label": "Button border width",
+      "default": 1
+    },
+    {
+      "type": "header",
+      "content": "Button colors"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text color",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "color",
+      "id": "button_border_color",
+      "label": "Button border color",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_background",
+      "label": "Button hover background",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_text_color",
+      "label": "Button hover text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_border_color",
+      "label": "Button hover border color",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "color",
+      "id": "button_active_background",
+      "label": "Active button background",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "color",
+      "id": "button_active_text_color",
+      "label": "Active button text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_active_border_color",
+      "label": "Active button border color",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "header",
+      "content": "Section style"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#0d1e48"
+    },
+    {
+      "type": "range",
+      "id": "section_padding",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "label": "Section padding",
+      "default": 40
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection filter bar"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,37 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "header-group.json",
+  "context": {
+    "market": "usa"
+  },
+  "sections": {
+    "announcement-bar": {
+      "settings": {},
+      "blocks": {
+        "message_zGW3ME": {
+          "disabled": true,
+          "settings": {}
+        },
+        "message_W3VAkq": {
+          "disabled": false,
+          "settings": {
+            "text": "WE COVER TARIFFS & CUSTOMS DUTIES TO USA"
+          }
+        },
+        "message_GbjHie": {
+          "settings": {
+            "text": "Free Delivery on orders over £250"
+          }
+        }
+      }
+    }
+  }
+}

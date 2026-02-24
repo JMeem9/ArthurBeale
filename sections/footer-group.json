@@ -1,0 +1,234 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "multiple_media_with_text_dWpY7c": {
+      "type": "multiple-media-with-text",
+      "blocks": {
+        "image_TJzWaK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/shackleton-image_bc6024d3-d555-42a7-ac1a-369c564d7782.jpg",
+            "rotation": 0
+          }
+        },
+        "image_pMMG4R": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ArthurBeale-7683.jpg",
+            "rotation": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_TJzWaK",
+        "image_pMMG4R"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "reveal_on_scroll": true,
+        "separate_section_with_border": true,
+        "media_position_desktop": "before_text",
+        "media_position_mobile": "before_text",
+        "media_layout": "overlap",
+        "media_alignment": "center",
+        "media_alignment_offset": 0,
+        "media_mobile_alignment_offset": 0,
+        "text_alignment": "center",
+        "subheading": "",
+        "title": "About Arthur Beale",
+        "content": "<p>We are one of the United Kingdoms oldest chandlers, tracing our history back 500 years. We have supplied all sorts of exciting expeditions in our long history, including early Everest and Arctic Expeditions for Ernest Shackleton, Gino Watkins and many more.</p><p><br/>We pride ourselves on our passion and dedication for high quality kit <strong>for every adventure. </strong></p>",
+        "button_1_text": "",
+        "button_1_link": "",
+        "button_1_style": "solid",
+        "button_2_text": "",
+        "button_2_link": "",
+        "button_2_style": "solid"
+      }
+    },
+    "text-with-icons": {
+      "type": "text-with-icons",
+      "blocks": {
+        "icon-1": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-delivery-truck",
+            "icon_width": 24,
+            "mobile_icon_width": 24,
+            "title": "Free UK Delivery on orders over £75",
+            "content": "<p>Free European Delivery on orders over £250</p>"
+          }
+        },
+        "icon-2": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-return",
+            "icon_width": 24,
+            "mobile_icon_width": 24,
+            "title": "Satisfied or refunded",
+            "content": "<p>Zero-hassle returns policy</p>"
+          }
+        },
+        "icon-3": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-operator",
+            "icon_width": 24,
+            "mobile_icon_width": 24,
+            "title": "Talk to a real person...",
+            "content": "<p>Call us on <a href=\"tel:+441844275426\" target=\"_blank\" title=\"tel:+441844275426\">01844 275426</a></p>"
+          }
+        },
+        "icon-4": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-chat",
+            "icon_width": 24,
+            "mobile_icon_width": 24,
+            "title": "Connect Instantly",
+            "content": "<p>Use our <a href=\"https://arthurbeale.co.uk/?chat\" target=\"_blank\" title=\"https://arthurbeale.co.uk/?chat\">live chat</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon-1",
+        "icon-2",
+        "icon-3",
+        "icon-4"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "stack_on_mobile": false,
+        "icon_color": "",
+        "text_color": "",
+        "text_alignment": "center"
+      }
+    },
+    "rich_text_9jAAC4": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_TbNK7w": {
+          "type": "subheading",
+          "settings": {
+            "text": "About Arthur Beale"
+          }
+        },
+        "heading_fXb6az": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Heading",
+            "heading_tag": "h1"
+          }
+        },
+        "richtext_jMJ7YW": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>We are one of the United Kingdoms oldest chandlers, tracing our history back 500 years. We have supplied all sorts of exciting expeditions in our long history, including early Everest and Arctic Expeditions for Ernest Shackleton, Gino Watkins and many more.</p><p><br/>We pride ourselves on our passion and dedication for high quality kit <strong>for every adventure. </strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_TbNK7w",
+        "heading_fXb6az",
+        "richtext_jMJ7YW"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-2",
+        "separate_section_with_border": true,
+        "content_width": "xs",
+        "text_position": "start",
+        "remove_vertical_spacing": false
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "links_rQiHP7": {
+          "type": "links",
+          "settings": {
+            "menu": "wholesale-retailers",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "links": {
+          "type": "links",
+          "settings": {
+            "menu": "enquiries",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "links_Giea9W": {
+          "type": "links",
+          "settings": {
+            "menu": "important-information",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "links_7EUcxx": {
+          "type": "links",
+          "settings": {
+            "menu": "explore",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "text_GkCCWD": {
+          "type": "text",
+          "settings": {
+            "title": "Visit Our Warehouse Shop",
+            "content": "<p><strong>Open Monday - Friday: 9:00 - 16:00</strong></p><p><strong>Address: Arthur Beale Ltd, Severalles Farm, Ilmer. Bucks. HP27 9QZ</strong></p>",
+            "enable_follow_on_shop": true
+          }
+        },
+        "text": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "About Arthur Beale",
+            "content": "<p>We are one of the United Kingdoms oldest chandlers, tracing our history back 500 years. We have supplied all sorts of exciting expeditions in our long history, including early Everest and Arctic Expeditions for Ernest Shackleton, Gino Watkins and many more.</p><p><br/>We pride ourselves on our passion and dedication for high quality kit <strong>for every adventure. </strong></p>",
+            "enable_follow_on_shop": true
+          }
+        }
+      },
+      "block_order": [
+        "links_rQiHP7",
+        "links",
+        "links_Giea9W",
+        "links_7EUcxx",
+        "text_GkCCWD",
+        "text"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "show_social_media": true,
+        "show_payment_icons": true,
+        "show_country_selector": true,
+        "show_country_name": true,
+        "show_country_flag": true,
+        "show_locale_selector": true
+      }
+    }
+  },
+  "order": [
+    "text-with-icons",
+    "multiple_media_with_text_dWpY7c",
+    "rich_text_9jAAC4",
+    "footer"
+  ]
+}

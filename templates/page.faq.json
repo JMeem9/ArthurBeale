@@ -1,0 +1,157 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "category_j48Q6Q": {
+          "type": "category",
+          "settings": {
+            "title": "Products",
+            "icon": "none",
+            "icon_width": 16
+          }
+        },
+        "question_VKPYC4": {
+          "type": "question",
+          "settings": {
+            "question": "How do I exchange/return a product?",
+            "answer": "<p>We have a 28 days policy during which we accept returns/exchanges. </p><p>Please download our <a href=\"https://cdn.shopify.com/s/files/1/0404/8951/7214/files/AB_Return_and_Exchange_Form.pdf?v=1638271507\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/0404/8951/7214/files/AB_Return_and_Exchange_Form.pdf?v=1638271507\">returns form</a> and include it in the parcel you are sending back to us. The form includes the return address that the goods can be sent back to. </p><p>It can take 2-5 days after receiving the goods for the refund or exchange to take place and you will receive a notification when this has happened.</p><p><a href=\"https://cdn.shopify.com/s/files/1/0404/8951/7214/files/AB_Return_and_Exchange_Form.pdf?v=1638271507\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/0404/8951/7214/files/AB_Return_and_Exchange_Form.pdf?v=1638271507\"><strong>You can open and print our returns form through this link</strong></a></p>"
+          }
+        },
+        "question_hPanFG": {
+          "type": "question",
+          "settings": {
+            "question": "I have a question about a certain product...",
+            "answer": "<p>Any product-specific questions, please either call us on <a href=\"tel:+442078369034\" title=\"tel:+442078369034\">020 7836 9034</a> or email us on <a href=\"mailto:sales@arthurbeale.co.uk?subject=Contact%20Form\" target=\"_blank\" title=\"mailto:sales@arthurbeale.co.uk?subject=Contact%20Form\"><strong>sales@arthurbeale.co.uk</strong></a>. We will do our very best to answer all your questions</p>"
+          }
+        },
+        "question_bKi6Vr": {
+          "type": "question",
+          "settings": {
+            "question": "Can I come to the warehouse to see the products?",
+            "answer": "<p>Yes, our warehouse is open Monday - Friday: 9:30 - 15:30<br/><br/>Address: Arthur Beale Ltd, Severalles Farm, Ilmer. Bucks. HP27 9QZ</p><p>If you have a specific product in mind that you would like to see, please call us on <a href=\"tel:+442078369034\" title=\"tel:+442078369034\">020 7836 9034</a> or email us on <a href=\"mailto:sales@arthurbeale.co.uk?subject=Contact%20Form\" target=\"_blank\" title=\"mailto:sales@arthurbeale.co.uk?subject=Contact%20Form\"><strong>sales@arthurbeale.co.uk </strong></a>to check we have stock before visiting. </p>"
+          }
+        },
+        "category_txG7YE": {
+          "type": "category",
+          "settings": {
+            "title": "Discounts",
+            "icon": "none",
+            "icon_width": 16
+          }
+        },
+        "question_CFXKPr": {
+          "type": "question",
+          "settings": {
+            "question": "Do you offer Trade or bulk-quantity discounts?",
+            "answer": "<p>If you require any of our products in larger-than-usual quantities, please don't hesitate to contact us (call us on<a href=\"tel:+442078369034\" target=\"_blank\" title=\"tel:+442078369034\">020 7836 9034</a>or email us on<a href=\"mailto:sales@arthurbeale.co.uk?subject=Contact%20Form\" target=\"_blank\" title=\"mailto:sales@arthurbeale.co.uk?subject=Contact%20Form\"><strong>sales@arthurbeale.co.uk</strong></a>) and we would be more than happy to discuss pricing and set up an account specifically tailored to your needs.</p>"
+          }
+        },
+        "question_HnNnXb": {
+          "type": "question",
+          "settings": {
+            "question": "Do you offer discounts for Sailing/Yacht Clubs?",
+            "answer": "<p>Yes! We currently offer <strong>10% off every order</strong> to members of the various clubs. </p><p>Please see our <a href=\"/pages/membership-discount-form\" title=\"Membership Discount\">membership discount form</a> to see if your club is included within our discount.<em> </em></p><p>In order to claim this membership discount, please sign up using our <a href=\"/pages/membership-discount-form\" title=\"Membership Discount\">membership discount form</a>, and we will email you over all the details. </p><p>If you are part of a club which you think would benefit from an Arthur Beale membership discount, then please email us at marketing@arthurbeale.co.uk and we will discuss all the details. </p>"
+          }
+        },
+        "question_wjMVcN": {
+          "type": "question",
+          "settings": {
+            "question": "I did not receive my mailing list discount?",
+            "answer": "<p>If you did not receive our mailing list discount, please check your spam/junk folders as occasionally our emails do end up in there! If you still can't find it, please email marketing@arthurbeale.co.uk and we will sort this for you ASAP.</p>"
+          }
+        },
+        "category": {
+          "type": "category",
+          "settings": {
+            "title": "Order",
+            "icon": "none",
+            "icon_width": 16
+          }
+        },
+        "question_ATkRTb": {
+          "type": "question",
+          "settings": {
+            "question": "Where is my order?",
+            "answer": "<p>You can find updates on your order by following the link which you received on your confirmation email. </p><p>You can track your order once it has been dispatched by following the tracking link in the email you would have received. </p><p>If you have any questions, please email <a href=\"mailto:sales@arthurbeale.co.uk\">sales@arthurbeale.co.uk</a>.</p>"
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "How long will it take to get my orders?",
+            "answer": "<p>It depends on where you are. UK orders take 1-4 days to arrive once your order is dispatched, depending on the shipping method you chose at check out. Overseas deliveries can take anywhere from 7-16 days. </p><p>You can track your order once it has been dispatched by following the tracking link in the email you would have received.</p>"
+          }
+        },
+        "question_haU8iD": {
+          "type": "question",
+          "settings": {
+            "question": "Will I have to pay any hidden charges if I live in the EU (taxes, import duties, customs)?",
+            "answer": "<p>No! Since Brexit we have worked very hard to find a shipping solution which works in favour of our EU customers. We now offer a flat rate shipping to the EU for £25, which includes all taxes, import duties and customs paid, so you don't have any unpleasant surprises! We have worked closely with DHL to enable this, and if for any chance you do end up being charged an additional fee, please contact us at sales@arthurbeale.co.uk and we will look into this and reimburse you. </p>"
+          }
+        },
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "Do you offer worldwide shipping?",
+            "answer": "<p>Yes! We ship to most countries in the world, for a flat rate of £25. You will see at the check-out if we ship to your country, but chances are that we do! Unfortunately we are unable to ship our alcoholic spirits, hazardous and/or very heavy goods outside of the UK.</p>"
+          }
+        },
+        "question_ibtLrJ": {
+          "type": "question",
+          "settings": {
+            "question": "What shipping carriers do you use?",
+            "answer": "<p>We use all major carriers, and local courier partners. You’ll be asked to select a delivery method during checkout.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "category_j48Q6Q",
+        "question_VKPYC4",
+        "question_hPanFG",
+        "question_bKi6Vr",
+        "category_txG7YE",
+        "question_CFXKPr",
+        "question_HnNnXb",
+        "question_wjMVcN",
+        "category",
+        "question_ATkRTb",
+        "question-2",
+        "question_haU8iD",
+        "question-1",
+        "question_ibtLrJ"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "show_categories": false,
+        "subheading": "Need help?",
+        "title": "Frequently Asked Questions",
+        "content": ""
+      }
+    },
+    "contact_NccMTn": {
+      "type": "contact",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "subheading": "",
+        "title": "Any Questions?",
+        "content": ""
+      }
+    }
+  },
+  "order": [
+    "faq",
+    "contact_NccMTn"
+  ]
+}

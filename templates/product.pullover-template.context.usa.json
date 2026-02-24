@@ -1,0 +1,53 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.pullover-template.json",
+  "context": {
+    "market": "usa"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "text_zNHPV": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "<p><em>This price includes tariffs, customs duties and taxes. </em><a href=\"/policies/shipping-policy\" title=\"Shipping Policy\"><em>Shipping</em></a><em> will be calculated at checkout.</em></p>"
+          }
+        },
+        "price": {
+          "settings": {
+            "show_taxes_notice": false
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "reviews_io_reviewsio_rating_output_nidHMU",
+        "price",
+        "text_zNHPV",
+        "offers_mxJmph",
+        "inventory_nWDjdw",
+        "payment_terms",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons_TQECc3",
+        "text_nAthy4",
+        "complementary_products",
+        "pickup_availability_NQrCtc",
+        "description",
+        "more_information_4bztPC",
+        "image_4zNnKW"
+      ]
+    }
+  }
+}
