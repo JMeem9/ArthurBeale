@@ -67,8 +67,8 @@
             "image": "shopify://shop_images/ArthurBeale_-0289.jpg",
             "expand_collection": false,
             "content_position": "place-self-end-start text-start",
-            "subheading": "VALENTINE'S OFFER",
-            "title": "BUY ONE ARTHUR BEALE PULLOVER, GET THE SECOND 30% OFF",
+            "subheading": "essential kit",
+            "title": "winter pullovers",
             "button_text": "shop now",
             "button_link": "shopify://collections/arthur-beale-jumpers",
             "overlay_color": "#000000",
@@ -163,13 +163,13 @@
           "settings": {
             "color_scheme": "",
             "collection": "",
-            "image": "shopify://shop_images/KateJamieson.jpg",
+            "image": "shopify://shop_images/The_art_of_adventure_Instagram_Post_45.jpg",
             "expand_collection": false,
             "content_position": "place-self-end-start text-start",
-            "subheading": "the arthur beale 2025",
-            "title": "Photo competition",
-            "button_text": "see more",
-            "button_link": "shopify://blogs/blog/the-arthur-beale-photography-competition-2025",
+            "subheading": "ARTHUR BEALE PRESENTS",
+            "title": "THE ART OF ADVENTURE PODCAST",
+            "button_text": "WATCH THE TRAILER",
+            "button_link": "shopify://blogs/podcast/arthur-beale-presents-the-art-of-adventure-podcast",
             "overlay_color": "#000000",
             "overlay_opacity": 30
           }
@@ -256,6 +256,7 @@
         },
         "heading_CW7K6P": {
           "type": "heading",
+          "disabled": true,
           "settings": {
             "text": "BUILD YOUR OWN KNITWEAR BUNDLE",
             "heading_tag": "h1"
@@ -284,6 +285,7 @@
         "richtext_kntNqB",
         "button_JLUYnT"
       ],
+      "disabled": true,
       "name": "t:sections.image_with_text.presets.image_with_text.name",
       "settings": {
         "color_scheme": "",
@@ -536,12 +538,25 @@
         "button_link": "",
         "button_text": "View all"
       }
+    },
+    "custom_liquid_UFKrAR": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom_liquid.presets.custom_liquid.name",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "liquid": "<iframe src=\"https://player.rss.com/artofadventure?theme=light&v=2&hl=aGlkZV9sb2dv\" width=\"100%\" height=\"303px\" title=\"The Art of Adventure\" frameBorder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen scrolling=\"no\"><a href=\"https://rss.com/podcasts/artofadventure\">The Art of Adventure | RSS.com</a></iframe>",
+        "text_alignment": "center"
+      }
     }
   },
   "order": [
     "slideshow",
     "collection-list",
     "featured_collections_fEVmVE",
+    "custom_liquid_UFKrAR",
     "image_with_text_wdwLJ3",
     "multiple_media_with_text_yGJxei",
     "17158685588d93bd1e",

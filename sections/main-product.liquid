@@ -43,16 +43,14 @@
   <div class="container {% unless section.settings.container_size == 'full' %}container--{{ section.settings.container_size }}{% endunless %}">
     <div class="product">
       {%- if product.media.size > 0 -%}
-        {% comment %} {%- render 'product-gallery',
+        {%- render 'product-gallery',
             product: product,
             desktop_layout: section.settings.desktop_media_layout,
             mobile_controls: section.settings.mobile_controls,
             enable_media_autoplay: section.settings.enable_media_autoplay,
             enable_video_looping: section.settings.enable_video_looping,
             enable_image_zoom: section.settings.enable_image_zoom,
-            max_image_zoom_level: section.settings.max_image_zoom_level -%} {% endcomment %}
-
-        {%- render 'oz48-pdp-media-gallery' -%}
+            max_image_zoom_level: section.settings.max_image_zoom_level -%}
       {%- endif -%}
 
       {%- render 'product-info', product: product, center_basic_info: section.settings.center_basic_info, has_content_below_gallery: has_content_below_gallery, update_url: true -%}

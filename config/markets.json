@@ -17,9 +17,6 @@
     },
     "oceania": {
       "parent": "@default"
-    },
-    "asia": {
-      "parent": "@default"
     }
   }
 }
