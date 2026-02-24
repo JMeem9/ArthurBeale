@@ -1,0 +1,8 @@
+# Ignore the entire .shopify directory
+# Shopify
+config/settings_data.json
+
+# Node (if using build tools)
+node_modules/
+dist/
+.env
