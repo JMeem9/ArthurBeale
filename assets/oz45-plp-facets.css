@@ -1,0 +1,114 @@
+.oz45-facets-drawer {
+    .accordion.group {
+        border-top: none !important;
+        border-bottom: 1px solid #DBDDE4 !important;
+    }
+
+    .accordion__toggle {
+        padding: 20px 0 !important;
+    }
+
+    .accordion__toggle .text-with-icon {
+        font-weight: 700;
+        font-size: 12px;
+        line-height: 20px;
+        letter-spacing: 2.16px;
+        text-transform: uppercase;
+    }
+
+    .checkbox-control .switch {
+        background: #0D1E4826;
+    }
+
+    .checkbox-control .text-subdued {
+        color: #0D1E48;
+    }
+
+    .accordion__content .price-range .input-group .text-subdued {
+        color: #0D1E48A6;
+    }
+
+    .accordion__content .price-range .input-group input,
+    .accordion__content .price-range .input-group input::placeholder {
+        color: #0D1E48A6;
+    }
+
+    .accordion__content .price-range .range-group {
+        background: linear-gradient(to var(--transform-origin-end), #dbdee3 var(--range-min), #0D1E48 var(--range-min), #0D1E48 var(--range-max), #dbdee3 var(--range-max));
+    }
+
+    .input-prefix {
+        border: 1px solid #0D1E481F
+    }
+
+    .checkbox {
+        flex-shrink: 0;
+        background: rgb(var(--text-color));
+        opacity: 1;
+        pointer-events: auto;
+        border-radius: 0;
+        width: 24px;
+        height: 24px;
+        border: 1px solid #DBDDE4;
+        transition: opacity .2s;
+        display: block;
+        position: relative;
+        inset-block-start: unset;
+    }
+
+    .checkbox:checked {
+        background: #0D1E48;
+    }
+    .checkbox:checked ~ label {
+        transform: unset;
+    }
+    .checkbox:checked::after {
+        content: "";
+        position: absolute;
+        top: 3px;
+        left: 8px;
+        width: 7px;
+        height: 12px;
+        border: solid #fff;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+    }
+
+    .price-range input[type="range"]::-webkit-slider-thumb {
+        background: #0D1E48;
+    }
+
+    .price-range input[type="range"]::-moz-range-thumb {
+        background: #0D1E48;
+    }
+}
+
+.oz45-facets-drawer::part(content) {
+    background: #FFFFFF;
+    color: #0D1E48;
+    max-width: 358px;
+}
+
+.oz45-facets-drawer.drawer::part(header) {
+    border-block-end: 1px solid #DBDDE4 !important;
+    padding: 18px 20px !important;
+}
+
+.oz45-facets-drawer.drawer::part(body) {
+    padding: 32px 20px !important;
+}
+
+
+@media (min-width: 768px) {
+    .oz45-facets-drawer::part(content) {
+        max-width: 400px;
+    }
+
+    .oz45-facets-drawer.drawer::part(header) {
+        padding: 18px 32px !important;
+    }
+
+    .oz45-facets-drawer.drawer::part(body) {
+        padding: 11px 32px !important;
+    }
+}
