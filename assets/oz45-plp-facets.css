@@ -57,21 +57,25 @@
     }
 
     .checkbox:checked {
-        background: #0D1E48;
+        border: 1px solid #0D1E48;
     }
-    .checkbox:checked ~ label {
+
+    .checkbox:checked~label {
         transform: unset;
     }
+
     .checkbox:checked::after {
         content: "";
         position: absolute;
-        top: 3px;
-        left: 8px;
-        width: 7px;
-        height: 12px;
-        border: solid #fff;
-        border-width: 0 2px 2px 0;
-        transform: rotate(45deg);
+
+        width: 14px;
+        height: 14px;
+
+        background: #0D1E48;
+
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
     }
 
     .price-range input[type="range"]::-webkit-slider-thumb {
@@ -81,11 +85,53 @@
     .price-range input[type="range"]::-moz-range-thumb {
         background: #0D1E48;
     }
+
+    .block-swatch {
+        border: 1px solid #DBDDE4;
+        color: #0D1E48;
+        padding: 6px;
+        min-width: 38px;
+        min-height: 38px;
+        line-height: 20px;
+    }
+
+    input[type="checkbox"]:checked+.block-swatch {
+        border-color: #0D1E48;
+    }
+
+    .accordion__toggle .text-with-link {
+        font-weight: 300;
+        text-decoration: underline;
+    }
+
+    .filter-color-label-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .filter-color label.color-swatch {
+        height: 24px;
+        width: 24px;
+        padding: 3px;
+    }
+
+    .button {
+        background: #0D1E48;
+        color: #fff;
+        border: 1px solid #0D1E48;
+    }
+    .button.clear-filter-button {
+        color: #0D1E48 !important;
+        background: #FFFFFF !important;
+        margin-right: 20px;
+    }
 }
 
 .oz45-facets-drawer::part(content) {
     background: #FFFFFF;
     color: #0D1E48;
+    opacity: 1;
     max-width: 358px;
 }
 
@@ -98,6 +144,10 @@
     padding: 32px 20px !important;
 }
 
+.oz45-facets-drawer.drawer::part(footer) {
+    background-color: #fff;
+    border-block-start: 1px solid #DBDDE4 !important;
+}
 
 @media (min-width: 768px) {
     .oz45-facets-drawer::part(content) {
@@ -109,6 +159,6 @@
     }
 
     .oz45-facets-drawer.drawer::part(body) {
-        padding: 11px 32px !important;
+        padding: 11px 32px 32px !important;
     }
 }

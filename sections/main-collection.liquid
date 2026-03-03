@@ -192,7 +192,16 @@ LIQUID
 
                 <div slot="footer">
                   {%- assign button_content = 'collection.faceting.apply_filters' | t -%}
-                  {%- render 'button', type: 'button', content: button_content, stretch: true, is: 'dialog-close-button' -%}
+                  {%- assign button_content_clear = 'collection.faceting.clear_filters' | t -%}
+                  {%- if request.page_type == 'collection' -%}
+                    {%- assign default_url = collection.url -%}
+                  {%- else -%}
+                    {%- capture default_url -%}{{ routes.search_url }}?q={{ search.terms }}&type=product&sort_by={{ search.sort_by }}{%- endcapture -%}
+                  {%- endif -%}
+                  <a href="{{ default_url }}" type="button" class="button clear-filter-button">
+                    {{ button_content_clear }}
+                  </a>
+                  {%- render 'button', type: 'button', content: button_content, is: 'dialog-close-button' -%}
                 </div>
               </facets-drawer>
 

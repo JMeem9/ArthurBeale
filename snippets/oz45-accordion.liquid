@@ -29,7 +29,7 @@ Supported parameters
     {%- comment -%}iOS 14 does not support flex on the summary itself, so we have to use this extra div{%- endcomment -%}
     <span class="accordion__toggle {% if show_title_as_text %}text-lg{% else %}h6{% endif %}">
       {%- if custom_icon != blank or icon != 'none' -%}
-        <span class="text-with-icon gap-4">
+        <span class="text-with-icon gap-6">
           {%- if custom_icon != blank -%}
             {{- custom_icon | image_url: width: custom_icon.width | image_tag: loading: 'lazy', sizes: '16px', widths: '16,32,48', class: 'constrained-image', style: '--image-max-width: 16px' -}}
           {%- else -%}
@@ -37,6 +37,9 @@ Supported parameters
           {%- endif -%}
 
           {{- title -}}
+        {% if name == "filter.v.option.size" %}
+          <a href="#" class="text-with-link">Size Guide</a>
+        {% endif %}
         </span>
       {%- else -%}
         <span>{{ title }}</span>
