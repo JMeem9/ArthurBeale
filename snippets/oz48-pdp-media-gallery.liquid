@@ -1,0 +1,342 @@
+{{ 'oz48-pdp-media-gallery.css' | asset_url | stylesheet_tag }}
+
+<div class="oz48-product-gallery">
+  <button class="oz48-product-gallery__zoom-button circle-button circle-button--sm">
+    <span class="sr-only">{{ 'product.gallery.zoom' | t }}</span>
+    {%- render 'icon' with 'zoom' -%}
+  </button>
+  <!-- MAIN SWIPER -->
+  <div class="swiper oz48-main-product-swiper">
+    <div class="swiper-wrapper">
+      {% for media in product.media %}
+        <div
+          class="swiper-slide product-gallery__media snap-center {% if media == default_media %}is-initial{% endif %}"
+          data-media-type="{{ media.media_type }}"
+          data-media-id="{{ media.id }}"
+          data-index="{{ forloop.index0 }}"
+        >
+          {% case media.media_type %}
+            {% when 'image' %}
+              {{ media | image_url: width: 1400 | image_tag: loading: 'lazy', class: 'ProductGallery__image' }}
+            {% else %}
+              {{ media | media_tag }}
+          {% endcase %}
+        </div>
+      {% endfor %}
+    </div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+
+  {% if product.media.size > 1 %}
+    <div class="oz48-main-product-swiper-thumbs-container">
+      <div class="swiper oz48-main-product-swiper-thumbs">
+        <div class="swiper-button-prev">
+          <svg width="16" viewBox="0 0 18 16" fill="none">
+            <path d="M1 11 9 3l8 8" stroke="currentColor" stroke-linecap="square"/>
+          </svg>
+        </div>
+        <div class="swiper-wrapper">
+          {% for media in product.media %}
+            {% if media.media_type == 'image' %}
+              <div class="swiper-slide">
+                {{ media | image_url: height: 157, width: 111 | image_tag: loading: 'lazy' }}
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+        <div class="swiper-button-next">
+          <svg width="16" viewBox="0 0 18 20" fill="none">
+            <path d="M1 5 9 13l8-8" stroke="currentColor" stroke-linecap="square"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  {% endif %}
+</div>
+
+<!-- FULLSCREEN OVERLAY -->
+<div class="oz48-fullscreen-gallery" id="oz48FullscreenGallery">
+  <div class="swiper oz48-fullscreen-swiper">
+    <div class="swiper-wrapper">
+      {% for media in product.media %}
+        {% if media.media_type == 'image' %}
+          <div class="swiper-slide">
+            <div class="swiper-zoom-container oz48-fullscreen-img-overlay">
+              {{ media | image_url: width: 2000 | image_tag }}
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+  <div class="swiper oz48-fullscreen-thumbs oz48-fullscreen-img-overlay">
+    <div class="swiper-wrapper">
+      {% for media in product.media %}
+        {% if media.media_type == 'image' %}
+          <div class="swiper-slide">
+            {{ media | image_url: width: 80 | image_tag }}
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+  <!-- Top-center navigation buttons -->
+  <div class="oz48-fullscreen-gallery__controls oz48-fullscreen-img-overlay">
+    <div class="swiper-button-prev oz48-fullscreen-gallery__prev"></div>
+    <button class="oz48-fullscreen-gallery__close" aria-label="Close">
+      <svg width="16" viewBox="0 0 16 16" fill="none">
+        <path d="m1 1 14 14M1 15 15 1" stroke="currentColor" stroke-width="1"/>
+      </svg>
+    </button>
+    <div class="swiper-button-next oz48-fullscreen-gallery__next"></div>
+  </div>
+</div>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+
+<script>
+    const initialVariantMediaId = "{{ product.selected_or_first_available_variant.featured_media.id }}";
+    document.addEventListener('DOMContentLoaded', () => {
+      const hasSlides = (selector) => {
+        const container = document.querySelector(selector);
+        return container && container.querySelectorAll('.swiper-slide').length > 0;
+      };
+
+      let thumbs, main;
+
+      if (hasSlides('.oz48-main-product-swiper-thumbs')) {
+        const thumbsEl = document.querySelector('.oz48-main-product-swiper-thumbs');
+
+        thumbs = new Swiper(thumbsEl, {
+          spaceBetween: 8,
+          watchSlidesProgress: true,
+          watchSlidesVisibility: true,
+          slideToClickedSlide: true,
+          watchOverflow: true,
+          navigation: {
+            nextEl: '.oz48-main-product-swiper-thumbs .swiper-button-next',
+            prevEl: '.oz48-main-product-swiper-thumbs .swiper-button-prev',
+          },
+          breakpoints: {
+            0: { slidesPerView: 4, direction: 'horizontal', centerInsufficientSlides: true },
+            360: { slidesPerView: 5, direction: 'horizontal', centerInsufficientSlides: true },
+            500: { slidesPerView: 6, direction: 'horizontal', centerInsufficientSlides: true },
+            640: { slidesPerView: 7, direction: 'horizontal', centerInsufficientSlides: true },
+            768: { slidesPerView: 8, direction: 'horizontal', centerInsufficientSlides: true },
+            820: { slidesPerView: 9, direction: 'horizontal', centerInsufficientSlides: true },
+            1024: { direction: 'vertical', slidesPerView: 4, centerInsufficientSlides: false },
+            1280: { direction: 'vertical', slidesPerView: 4, centerInsufficientSlides: false },
+            2560: { direction: 'vertical', slidesPerView: 5, centerInsufficientSlides: false},
+          },
+        });
+      }
+
+      if (hasSlides('.oz48-main-product-swiper')) {
+        const mainOptions = {
+          spaceBetween: 3,
+          navigation: {
+            nextEl: '.oz48-main-product-swiper .swiper-button-next',
+            prevEl: '.oz48-main-product-swiper .swiper-button-prev',
+          },
+        };
+
+        if (thumbs) mainOptions.thumbs = { swiper: thumbs };
+
+        main = new Swiper('.oz48-main-product-swiper', mainOptions);
+      }
+      if (main && initialVariantMediaId) {
+        const slides = document.querySelectorAll('.oz48-main-product-swiper .swiper-slide');
+
+        slides.forEach((slide, index) => {
+          if (slide.dataset.mediaId === initialVariantMediaId) {
+            main.slideTo(index, 0);
+          }
+        });
+      }
+      document.addEventListener('variant:change', (event) => {
+        const variant = event.detail.variant;
+        if (!variant || !variant.featured_media) return;
+
+        const mediaId = String(variant.featured_media.id);
+
+        const slides = document.querySelectorAll(
+          '.oz48-main-product-swiper .swiper-slide'
+        );
+
+        let targetIndex = -1;
+
+        slides.forEach((slide, index) => {
+          if (slide.dataset.mediaId === mediaId) {
+            targetIndex = index;
+          }
+        });
+
+        if (targetIndex !== -1 && main) {
+          if (main.activeIndex !== targetIndex) {
+            main.slideTo(targetIndex);
+          }
+        }
+      });
+
+      // FULLSCREEN
+      let fsThumbs = null;
+      const fsThumbsEl = document.querySelector('.oz48-fullscreen-thumbs');
+
+      if (fsThumbsEl && fsThumbsEl.querySelectorAll('.swiper-slide').length > 0) {
+        fsThumbs = new Swiper(fsThumbsEl, {
+          spaceBetween: 8,
+          watchSlidesProgress: true,
+          watchSlidesVisibility: true,
+          slideToClickedSlide: true,
+          watchOverflow: true,
+          breakpoints: {
+            0: { slidesPerView: 4, direction: 'horizontal', centerInsufficientSlides: true },
+            360: { slidesPerView: 5, direction: 'horizontal', centerInsufficientSlides: true },
+            425: { slidesPerView: 6, direction: 'horizontal', centerInsufficientSlides: true },
+            500: { slidesPerView: 7, direction: 'horizontal', centerInsufficientSlides: true },
+            540: { slidesPerView: 8, direction: 'horizontal', centerInsufficientSlides: true },
+          },
+        });
+      }
+
+      let fsMain = null;
+      const fsMainEl = document.querySelector('.oz48-fullscreen-swiper');
+
+      if (fsMainEl && fsMainEl.querySelectorAll('.swiper-slide').length > 0) {
+        const fsMainOptions = {
+          zoom: {
+            maxRatio: 3,
+            toggle: false,
+          },
+          on: {
+            click: function (swiper, event) {
+              const img = event.target.closest('.swiper-zoom-container img');
+
+              if (!img) return;
+
+              if (swiper.zoom.scale > 1) {
+                swiper.zoom.out();
+                img.classList.remove('is-zoomed');
+              } else {
+                swiper.zoom.in();
+                img.classList.add('is-zoomed');
+              }
+            },
+          },
+          observer: true,
+          observeParents: true,
+          navigation: {
+            nextEl: '.oz48-fullscreen-gallery__controls .swiper-button-next',
+            prevEl: '.oz48-fullscreen-gallery__controls .swiper-button-prev',
+          },
+        };
+
+        if (fsThumbs) {
+          fsMainOptions.thumbs = { swiper: fsThumbs };
+        }
+
+        fsMain = new Swiper(fsMainEl, fsMainOptions);
+        enableDragToClose();
+      }
+
+      if (fsMain) {
+        document.querySelector('.oz48-product-gallery__zoom-button').addEventListener('click', (e) => {
+          let currentIndex = fsMain.activeIndex;
+          openFullscreen(currentIndex);
+        });
+        document.querySelectorAll('.ProductGallery__image').forEach((img, index) => {
+          img.addEventListener('click', () => {
+            openFullscreen(index);
+          });
+        });
+
+        const overlay = document.getElementById('oz48FullscreenGallery');
+
+        overlay.addEventListener('click', (e) => {
+          if (!e.target.closest('.oz48-fullscreen-img-overlay')) {
+            closeFullscreen();
+          }
+        });
+        const closeBtn = document.querySelector('.oz48-fullscreen-gallery__close');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', () => {
+            closeFullscreen();
+          });
+        }
+      }
+
+      function enableDragToClose() {
+        const gallery = document.getElementById('oz48FullscreenGallery');
+        if (!gallery) return;
+
+        let startY = 0;
+        let currentY = 0;
+        let isDragging = false;
+        const threshold = 120;
+
+        gallery.addEventListener('touchstart', (e) => {
+          const overlay = e.target.closest('.oz48-fullscreen-img-overlay');
+          if (!overlay) return;
+
+          if (fsMain.zoom && fsMain.zoom.scale > 1) return;
+
+          startY = e.touches[0].clientY;
+          isDragging = true;
+        });
+
+        gallery.addEventListener('touchmove', (e) => {
+          if (!isDragging) return;
+
+          currentY = e.touches[0].clientY;
+          const deltaY = currentY - startY;
+
+          if (deltaY < 0) return;
+
+          const activeOverlay = gallery.querySelector(
+            '.swiper-slide-active .oz48-fullscreen-img-overlay'
+          );
+
+          if (activeOverlay) {
+            activeOverlay.style.transform = `translateY(${deltaY}px)`;
+            activeOverlay.style.transition = 'none';
+          }
+        });
+
+        gallery.addEventListener('touchend', () => {
+          if (!isDragging) return;
+          isDragging = false;
+
+          const deltaY = currentY - startY;
+
+          const activeOverlay = gallery.querySelector(
+            '.swiper-slide-active .oz48-fullscreen-img-overlay'
+          );
+
+          if (activeOverlay) {
+            activeOverlay.style.transition = 'transform 0.25s ease';
+            activeOverlay.style.transform = '';
+          }
+
+          if (deltaY > threshold) {
+            closeFullscreen();
+          }
+        });
+      }
+      function openFullscreen(index = 0) {
+        const galleryEl = document.getElementById('oz48FullscreenGallery');
+        galleryEl.classList.add('is-open');
+        requestAnimationFrame(() => {
+          fsMain.update();
+          if (fsThumbs) fsThumbs.update();
+          fsMain.slideTo(index, 0);
+        });
+      }
+
+      function closeFullscreen() {
+        const galleryEl = document.getElementById('oz48FullscreenGallery');
+        galleryEl.classList.remove('is-open');
+      }
+    });
+</script>

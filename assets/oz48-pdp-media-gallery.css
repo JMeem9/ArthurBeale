@@ -1,0 +1,370 @@
+.oz48-product-gallery {
+    position: relative;
+    width: 100%;
+}
+
+.oz48-product-gallery__zoom-button {
+    z-index: 2;
+    transition: opacity 0.2s, visibility 0.2s;
+    position: absolute;
+    inset-block-start: 1.25rem;
+    inset-inline-end: 0;
+    top: 20px;
+    right: 0;
+}
+
+.oz48-main-product-swiper {
+    width: 100%;
+    position: relative;
+}
+
+.oz48-main-product-swiper .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    cursor: var(--cursor-zoom-in-svg-url) 18 18, zoom-in;
+}
+
+.oz48-main-product-swiper img {
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    object-fit: contain;
+    background: #fff;
+}
+
+.oz48-main-product-swiper .swiper-button-prev,
+.oz48-main-product-swiper .swiper-button-next {
+
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #fefefe96;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+}
+
+.oz48-main-product-swiper .swiper-button-prev {
+    left: 0;
+}
+
+.oz48-main-product-swiper .swiper-button-next {
+    right: 0;
+    left: auto;
+}
+
+.oz48-main-product-swiper .swiper-button-next:after,
+.oz48-main-product-swiper .swiper-button-prev:after {
+    font-size: 16px;
+    color: #0e1311db;
+}
+
+.oz48-main-product-swiper .swiper-button-next.swiper-button-disabled,
+.oz48-main-product-swiper .swiper-button-prev.swiper-button-disabled {
+    pointer-events: auto !important;
+}
+
+.oz48-main-product-swiper {
+    width: 100%;
+    position: relative;
+}
+.oz48-main-product-swiper .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    cursor: var(--cursor-zoom-in-svg-url) 18 18, zoom-in;
+}
+
+.oz48-main-product-swiper img {
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    object-fit: contain;
+    background: #fff;
+}
+
+/* Thumbnail styles */
+
+.oz48-main-product-swiper-thumbs {
+    margin-top: 12px;
+}
+
+.oz48-main-product-swiper-thumbs .swiper-slide {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 3/4.2;
+    width: 63px;
+    overflow: hidden;
+}
+
+.oz48-main-product-swiper-thumbs img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.oz48-main-product-swiper-thumbs .swiper-slide-thumb-active {
+    opacity: 1 !important;
+    border: solid 1px #0d1e48;
+}
+
+.oz48-main-product-swiper-thumbs .swiper-button-prev,
+.oz48-main-product-swiper-thumbs .swiper-button-next {
+    display: none;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    color: #0e1311;
+    background: #ffffffd9;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.oz48-main-product-swiper-thumbs .swiper-button-prev {
+    top: -30px;
+}
+
+.oz48-main-product-swiper-thumbs .swiper-button-next {
+    top: auto;
+    bottom: -30px;
+}
+
+.oz48-main-product-swiper-thumbs .swiper-button-next svg,
+.oz48-main-product-swiper-thumbs .swiper-button-prev svg {
+    width: 21px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.oz48-main-product-swiper-thumbs .swiper-button-next.swiper-button-disabled,
+.oz48-main-product-swiper-thumbs .swiper-button-prev.swiper-button-disabled {
+    pointer-events: auto !important;
+}
+
+.oz48-main-product-swiper-thumbs .swiper-button-lock{
+    display: none !important;
+}
+.oz48-main-product-swiper-thumbs .swiper-button-prev::after,
+.oz48-main-product-swiper-thumbs .swiper-button-next::after {
+    display: none;
+}
+
+.oz48-main-product-swiper-thumbs::-webkit-scrollbar {
+    width: 6px;
+}
+
+.oz48-main-product-swiper-thumbs::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+}
+
+/* =========================================================
+   FULLSCREEN GALLERY
+  ========================================================= */
+
+.oz48-fullscreen-gallery {
+    position: fixed;
+    inset: 0;
+    background: #fff;
+    z-index: 999999;
+    display: none;
+    padding: 20px;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.oz48-fullscreen-gallery.is-open {
+    display: flex;
+    gap: 20px;
+}
+
+.oz48-fullscreen-swiper {
+    height: 70vh;
+    width: 100%;
+}
+
+.oz48-fullscreen-swiper .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+}
+
+.oz48-fullscreen-swiper img {
+    max-width: 100%;
+    max-height: 70vh !important;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.oz48-fullscreen-thumbs .swiper-wrapper {
+    align-items: center;
+}
+
+.oz48-fullscreen-thumbs.swiper-thumbs {
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.oz48-fullscreen-thumbs .swiper-slide {
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    cursor: pointer;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+}
+
+.oz48-fullscreen-thumbs img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.oz48-fullscreen-thumbs .swiper-slide-thumb-active {
+    opacity: 1 !important;
+    border: solid 1px #0d1e48;
+}
+
+.oz48-fullscreen-gallery__controls {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    z-index: 10;
+    margin: 0 auto 20px auto;
+}
+
+.oz48-fullscreen-gallery__controls .swiper-button-prev,
+.oz48-fullscreen-gallery__controls .swiper-button-next {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #fff;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0.125rem 0.625rem rgb(13 30 72 / 0.15);
+    border: none;
+    cursor: pointer;
+    top: 0;
+    margin: 0;
+    right: 0;
+    left: 0;
+}
+
+.oz48-fullscreen-gallery__controls .swiper-button-prev::after,
+.oz48-fullscreen-gallery__controls .swiper-button-next::after {
+    font-size: 12px;
+}
+
+.oz48-fullscreen-gallery__close {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0.125rem 0.625rem rgb(13 30 72 / 0.15);
+    border: none;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: transform 0.2s ease-in-out;
+}
+.oz48-fullscreen-gallery__close:hover,
+.oz48-fullscreen-gallery__next:hover,
+.oz48-fullscreen-gallery__prev:hover{
+    transform: scale(1.1);
+    transition: transform .2s ease-in-out;
+}
+
+.oz48-fullscreen-swiper .swiper-zoom-container {
+    pointer-events: auto;
+    width: auto !important;
+}
+
+.oz48-fullscreen-swiper .swiper-zoom-container img {
+    cursor: zoom-in;
+}
+
+.oz48-fullscreen-swiper .swiper-zoom-container img.is-zoomed {
+    cursor: grab !important;
+}
+
+.oz48-fullscreen-swiper .swiper-zoom-container img.is-zoomed:active {
+    cursor: grabbing !important;
+}
+
+@media (min-width: 1024px) {
+    .oz48-product-gallery {
+        display: flex;
+        align-items: flex-start;
+        flex-direction: row-reverse;
+        gap: 20px;
+    }
+
+    .oz48-product-gallery__zoom-button {
+        top: 40px;
+        right: 40px;
+    }
+
+    .oz48-main-product-swiper {
+        max-height: 70vh;
+    }
+
+    /* .oz48-main-product-swiper .swiper-button-next,
+    .oz48-main-product-swiper .swiper-button-prev {
+        display: none;
+    } */
+
+    .oz48-main-product-swiper-thumbs {
+        width: 111px;
+        height: 70vh;
+        margin-top: 0;
+        overflow: visible !important;
+        flex-shrink: 0;
+    }
+
+    .oz48-main-product-swiper-thumbs .swiper-button-prev,
+    .oz48-main-product-swiper-thumbs .swiper-button-next {
+        display: flex;
+    }
+    .oz48-main-product-swiper-thumbs-container {
+        display: flex;
+        flex-shrink: 0;
+        overflow-y: hidden;
+        padding: 30px 0;
+    }
+
+    .oz48-main-product-swiper-thumbs .swiper-wrapper {
+        flex-direction: column;
+    }
+
+    .oz48-main-product-swiper-thumbs .swiper-slide {
+        width: 100%;
+        height: 156px;
+    }
+
+    .oz48-fullscreen-gallery__close {
+        width: 56px;
+        height: 56px;
+    }
+}

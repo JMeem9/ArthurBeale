@@ -189,8 +189,6 @@
             "show_avatar": false,
             "enable_replies": false,
             "widget_spacing": 0,
-            "capitalise_headers": false,
-            "capitalise_buttons": false,
             "show_review_title": false,
             "default_sort": "highest_rating"
           }

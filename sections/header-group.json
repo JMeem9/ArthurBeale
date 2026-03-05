@@ -11,6 +11,51 @@
   "type": "header",
   "name": "Header group",
   "sections": {
+    "blocks_H78G7m": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_97ee711_x3EYRJ": {
+          "type": "ai_gen_block_97ee711",
+          "settings": {
+            "main_text": "BUY 1 ARTHUR BEALE PULLOVER, GET THE 2ND 30% OFF",
+            "secondary_text": "",
+            "button_text": "Shop now",
+            "button_link": "shopify://collections/arthur-beale-jumpers",
+            "enable_scroll": false,
+            "scroll_speed": 15,
+            "use_gradient": false,
+            "background_color": "#ff694d",
+            "gradient_color_1": "#ff694d",
+            "gradient_color_2": "#0d1e48",
+            "gradient_direction": 90,
+            "text_color": "#0d1e48",
+            "button_background_color": "#ffffff",
+            "button_text_color": "#0d1e48",
+            "button_border_color": "#ffffff",
+            "button_hover_background_color": "#0d1e48",
+            "button_hover_text_color": "#ffffff",
+            "button_hover_border_color": "#0d1e48",
+            "text_size": 14,
+            "secondary_text_size": 14,
+            "button_text_size": 14,
+            "text_weight": "500",
+            "padding": 16,
+            "text_button_spacing": 16,
+            "line_spacing": 8,
+            "button_mobile_layout": "below",
+            "button_padding_vertical": 4,
+            "button_padding_horizontal": 8,
+            "button_border_radius": 4
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_97ee711_x3EYRJ"
+      ],
+      "name": "Announcement banner",
+      "settings": {}
+    },
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
@@ -183,6 +228,7 @@
     }
   },
   "order": [
+    "blocks_H78G7m",
     "announcement-bar",
     "header"
   ]
